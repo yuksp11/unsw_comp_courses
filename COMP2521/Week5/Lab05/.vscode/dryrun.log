@@ -1,0 +1,10 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory '/import/kamen/4/z5324137/COMP2521/Week5/Lab05'
+gcc -Wall -Werror -g   -c -o runFb.o runFb.c
+gcc -Wall -Werror -g   -c -o Fb.o Fb.c
+gcc -Wall -Werror -g   -c -o List.o List.c
+gcc -Wall -Werror -g   -c -o Map.o Map.c
+gcc -Wall -Werror -g   -c -o Queue.o Queue.c
+gcc -Wall -Werror -g -o runFb runFb.o Fb.o List.o Map.o Queue.o
+make: Leaving directory '/import/kamen/4/z5324137/COMP2521/Week5/Lab05'
+ 

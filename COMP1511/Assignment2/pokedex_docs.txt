@@ -1,0 +1,113 @@
+[COMP1511 Extension Work]
+
+Write a summary of how you made the changes that you did:
+
+[E1:Summary] {{{ For the save_pokedex function, my goal is to save the pokemon
+id, name, height, weight and types of each pokemon at that instance in the 
+pokedex when the S <filename> command was used. To do that, I saved it in a string
+which also contained the data of the other pokemons in the pokedex. Each pokemon
+information is seperated by a new line to keep their data apart. After which, I called 
+the save_string function to save that long string into a given file.
+For the load_pokedex function, I would load the saved string into the pokemon in a new 
+pokedex so that I can store all the data of the pokedex. I do this by looping through 
+the string returned by the load_string function.
+
+}}}
+
+Write two tests to test your implementation of Extension 1 (Saving & Loading).
+
+[E1:Test 1] {{{
+
+}}}
+
+[E1:Test 2] {{{
+
+}}}
+
+===========================================================================
+
+Write a summary of how you made the changes that you did:
+
+[E2:Summary] {{{ For the functions get_pokemon_of_type, get_found_pokemon and 
+search_pokemon, I have noticed that these functions return a Pokedex. This meant
+that I had to create a new pokedex which will append all the pokemons that fulfil
+the conditions each function wants the pokemon to fulfil.
+For these functions, the common condition is that they each append pokemon that
+are set as found. The T(type) function checks if any of the pokemon matches the given 
+type, F (found) function only appends found pokemon and the R (search) function appends
+pokemon which has the given string appearing in its name.
+Particular changes I made were to the struct of the pokedex; I added a new field called
+Pokedex prev_state with the idea that I am making linked list of pokedexes. So for every 
+filter used, I get a new pokedex, I added that new_pokedex onto the head of the linked list
+of pokedexes. Then, everytime I get a new pokedex, I add it on to the head.
+For the E function, my aim is to get the prev_state pokedex because that is the pokedex state 
+that I want to revert to. Thus, I make the prev_state pointer point to the head of the linked
+list of pokedexes, making the previous state the new head. I then free the pokedex which was the 
+head previously as I want to remove that filter.
+
+}}}
+
+Write two tests to test your implementation of Extension 2 (Sub-Lists).
+
+[E2:Test 1] {{{ 
+Enter command: a 25 Pikachu 0.4 6.0 electric none
+Added Pikachu to the pokedex!
+Enter command: a 1 Bulbasaur 0.7 6.9 poison grass
+Added Bulbasaur to the pokedex!
+Enter command: a 3 Venusaur 2.0 100.0 poison grass
+Added Venusaur to the pokedex!
+Enter command: a 7 Squirtle 0.5 9.0 water none
+Added Squirtle to the pokedex!
+Enter command: a 16 Pidgey 0.3 1.8 flying normal
+Added Pidgey to the pokedex!
+Enter command: f 0
+Set current pokemon to not found
+Enter command: p
+--> #025: *******
+    #001: Bulbasaur
+    #003: Venusaur
+    #007: Squirtle
+    #016: Pidgey
+Enter command: T grass
+Enter command: p
+--> #001: Bulbasaur
+    #003: Venusaur
+Enter command: R Bu
+Enter command: p
+--> #001: Bulbasaur
+
+}}}
+
+[E2:Test 2] {{{
+Enter command: a 7 Squirtle 0.5 9.0 water none
+Added Squirtle to the pokedex!
+Enter command: a 16 Pidgey 0.3 1.8 flying normal
+Added Pidgey to the pokedex!
+Enter command: a 3 Venusaur 2.0 100.0 poison grass
+Added Venusaur to the pokedex!
+Enter command: a 1 Bulbasaur 0.7 6.9 poison grass
+Added Bulbasaur to the pokedex!
+Enter command: a 25 Pikachu 0.4 6.0 electric none
+Added Pikachu to the pokedex!
+Enter command: f 0
+Set current pokemon to not found
+Enter command: p
+--> #007: ********
+    #016: Pidgey
+    #003: Venusaur
+    #001: Bulbasaur
+    #025: Pikachu
+Enter command: R saur
+Enter command: p
+--> #003: Venusaur
+    #001: Bulbasaur
+Enter command: T grass
+Enter command: p
+--> #003: Venusaur
+    #001: Bulbasaur
+Enter command: E 
+Enter command: p
+--> #003: Venusaur
+    #001: Bulbasaur
+
+}}}

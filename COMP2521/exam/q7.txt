@@ -1,0 +1,16 @@
+Question 7
+
+(a) What would the array look like after each execution of the inner 
+    for loop?
+
+s o r t i n g i s a w e s o m e (initial state)
+
+o s r t i n g i a s e w o s e m
+
+
+(b) Expain the purpose of the statement `len = min(m, hi - (i + m) + 1);` 
+
+it is to find the length of the last half of the array to determine how many
+loops should be done to merge the 2 elements. this merging is done in the merge function
+
+

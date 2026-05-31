@@ -1,0 +1,8 @@
+# This file allows processes on the machine with id d2d52687cbf8251698c7657a5dd24840 using 
+# display vx8.orchestra.cse.unsw.EDU.AU:8000 to find the D-Bus session bus with the below address.
+# If the DBUS_SESSION_BUS_ADDRESS environment variable is set, it will
+# be used rather than this file.
+# See "man dbus-launch" for more details.
+DBUS_SESSION_BUS_ADDRESS='unix:abstract=/tmp/dbus-jOtV0NFy7D,guid=783d765987436baf5220dd04613b1a03'
+DBUS_SESSION_BUS_PID=37838
+DBUS_SESSION_BUS_WINDOWID=8388609

@@ -1,0 +1,11 @@
+[Default Applications]
+image/bmp=eog.desktop
+text/plain=gedit.desktop
+text/x-chdr=gedit.desktop
+text/x-csrc=gedit.desktop
+
+[Added Associations]
+image/bmp=eog.desktop
+text/plain=gedit.desktop
+text/x-chdr=gedit.desktop
+text/x-csrc=gedit.desktop

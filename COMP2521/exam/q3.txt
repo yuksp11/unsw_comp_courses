@@ -1,0 +1,45 @@
+Question 3
+
+(a) How many times (exact number) is the statement in line 3 executed 
+    (initialization of components)?
+5
+
+
+(b) How many times (exact number) is the statement in line 6 executed 
+    (deleting an edge from the list of edges)?
+
+2
+
+(c) What is the time complexity (in big-O notation) of testing whether
+    two nodes are in different components?
+
+O(V-1) where V is the total number of vertices in the graph
+
+(d) In the worst case, how many times (exact number) is the statement in
+    line 8 executed (merging two components)? Justify your answer.
+
+4. To merge 2 components together with 2 other components, lets say merging
+sydney-melb with auck-wellington,
+1. edge between syd-auck
+2. edge between syd wellington
+3. edge between melb-auck
+4. edge between melb-wellington
+This shows that merging and all an edges between the vertices requires line 8 to be run
+4 times. 
+
+(e) What is the worst case time complexity (in big-O notation) of
+    merging two components into a single component? Justify your answer.
+
+O(n^2) where n is the total number of vertices in the graph. 
+To merge components, it is required to loop through the whole graph to find the first component
+and in the same loop, loop through the graph to find the other component and the actual merging is O(1)
+if it is just adding edges.  
+
+(f) What is the overall worst case time complexity (in big-O notation)
+    of this algorithm? Ignore the complexity of lines 1 and 4. Justify
+    your answer.
+
+O(n + n^2) where n is from lines 2-3 for looping through all the nodes in the graph. n^2 is from the 
+worst case time complexity of merging two components into a single component as mentioned in (e).
+Simplifying that, we get O(n^2). 
+

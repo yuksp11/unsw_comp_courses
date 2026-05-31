@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<gconf>
+	<entry name="virtual_root" mtime="1658314390" type="string">
+		<stringvalue>file:///tmp_amd/kamen/export/kamen/4/z5324137/COMP2521/Week8/Lab08</stringvalue>
+	</entry>
+	<entry name="root" mtime="1658314390" type="string">
+		<stringvalue>file:///</stringvalue>
+	</entry>
+	<entry name="tree_view" mtime="1658314390" type="bool" value="true"/>
+</gconf>

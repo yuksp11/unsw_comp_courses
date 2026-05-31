@@ -1,0 +1,39 @@
+
+NOTE:
+- Your time complexities should be expressed in big-O notation and be in
+  terms of n, where n is the number of people who  have  been  added  to
+  Friendbook.
+
+===============
+  FbUnfriend
+===============
+
+- Worst case time complexity: O(n)
+
+- Explanation: FbUnfriend function uses the nameToId helper function 
+which uses helper functions MapContains and MapGet. 
+According to Map.h, the time complexities for both these map functions
+are O(log n). freeAdjList is O(n) so since n is dominating, it is O(n).
+
+===============
+FbMutualFriends
+===============
+
+- Worst case time complexity: O(n^2)
+
+- Explanation: The 'for' loop in the function loop through all the n
+number of people in Friendbook and the inAdjList func also loups thru all
+the people again.
+
+===============
+ FbFriendRecs1
+===============
+
+- Worst case time complexity: O(n^2*logn)
+
+- Explanation: The 'for' loop inside another 'for' loop resulted in
+(n-2) mutuals being looped over n times which gives n^2-2n. 
+Simplifying that, we get n^2 as the worst time complexity. 
+MapContains and MapGets are O(logn).
+Multiply logn with n^2 because it is in a loop.
+

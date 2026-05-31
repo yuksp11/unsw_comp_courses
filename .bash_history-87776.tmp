@@ -1,0 +1,500 @@
+./file_modes /tmp /web/cs1521/index.html
+1521 autotest file_modes
+dcc file_modes.c -o file_modes
+give cs1521 lab09_file_modes file_modes.c
+make invalid_utf8_byte
+xxd invalid_utf8_byte_examples/hello_world.txt
+./invalid_utf8_byte < invalid_utf8_byte_examples/hello_world.txt
+./invalid_utf8_byte < invalid_utf8_byte_examples/hello_world.tx
+./invalid_utf8_byte < invalid_utf8_byte_examples/hello_world.txt
+xxd invalid_utf8_byte_examples/bad_hello_world.txt
+./invalid_utf8_byte < invalid_utf8_byte_examples/bad_hello_world.txt
+xxd invalid_utf8_byte_examples/too_few_continuation_bytes.txt
+./invalid_utf8_byte < invalid_utf8_byte_examples/too_few_continuation_bytes.txt
+1521 autotest invalid_utf8_byte
+give cs1521 lab09_invalid_utf8_byte invalid_utf8_byte.c
+code diary.c
+dcc diary.c -o diary
+./diary Lisa
+cat $HOME/.diary
+dcc diary.c -o diary
+./diary Lisa
+cat $HOME/.diary
+dcc diary.c -o diary
+./diary Lisa
+cat $HOME/.diary
+dcc diary.c -o diary
+./diary Lisa
+cat $HOME/.diary
+dcc diary.c -o diary
+./diary Lisa
+cat $HOME/.diary
+./diary in this house
+./diary we obey the laws of thermodynamics
+cat $HOME/.diary
+1521 autotest diary
+give cs1521 lab09_diary diary.c
+man 3 opendir
+man 3 readdir
+unzip -oqq find_examples.zip
+./find find_examples/a | sort
+make file
+make find
+unzip -oqq find_examples.zip
+./find find_examples/a | sort
+./find find_examples/a | sort
+make file
+make find
+./find find_examples/a | sort
+1521 autotest find
+make find
+./find find_examples/a | sort
+1521 autotest find
+give cs1521 lab09_find find.c
+code lsld.c
+dcc lsld.c -o lsld
+mkdir -m 751 -p test_dir
+ls -ld test_dir invalid_utf8_byte_examples/hello_world.txt invalid_utf8_byte_examples lsld.c /home/cs1521/public_html
+./lsld test_dir invalid_utf8_byte_examples/hello_world.txt invalid_utf8_byte_examples lsld.c /home/cs1521/public_html
+1521 autotest lsld
+give cs1521 lab09_lsld lsld.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio/
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio/
+make subset0 subset1 subset2
+make subset0 subset1 subset2
+make subset0 subset1 subset2
+1521 autotest stdio subset0 subset1 subset2
+make subset2
+make subset2
+1521 autotest stdio subset2
+make subset0 subset1 subset2
+1521 autotest stdio subset0 subset1 subset2
+1521 autotest stdio subset0 subset1 subset2
+make subset2
+make subset2
+1521 autotest stdio subset2
+echo "::sshfs:`echo TTY`:`tty`"
+man 3 stat
+man 2 stat
+man 3 fseek
+,am 3 ftell
+man 3 ftell
+man 3 perror
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio/
+make subset0 subset1 subset2
+make subset0 subset1 subset2
+make subset0 subset1 subset2
+make subset0 subset1 subset2
+1521 autotest stdio subset0 subset1 subset2
+make subset0 subset1 subset2
+1521 autotest stdio subset0 subset1 subset2
+echo "::sshfs:`echo TTY`:`tty`"
+man 3 ferror
+man 3 clearerr
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio/
+make subset0 subset1 subset2
+1521 autotest stdio subset0 subset1 subset2
+make subset0 subset1 subset2
+1521 autotest stdio subset0 subset1 subset2
+make subset0 subset1 subset2
+1521 autotest stdio subset0 subset1 subset2
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio/
+void cs1521_clearerr(cs1521_FILE *stream) {
+    (void) stream;
+    cs1521_printf("TODO: implement cs1521_clearerr (SUBSET 2)\n");
+    return;
+}
+give cs1521 ass1_mips_metro mips_metro.s
+give cs1521 ass2_stdio cs1521_stdio.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week9/test09
+dcc leave_only_ascii.c -o leave_only_ascii
+echo -e 'hello\xBAworld' >file2
+ls -l file2
+dcc leave_only_ascii.c -o leave_only_ascii
+echo -e 'hello\xBAworld' >file2
+ls -l file2
+hexdump -C file2
+./leave_only_ascii file2
+ls -l file2
+hexdump -C file2
+file file2
+1521 autotest leave_only_ascii
+dcc leave_only_ascii.c -o leave_only_ascii
+1521 autotest leave_only_ascii
+give cs1521 test09_leave_only_ascii leave_only_ascii.c
+dcc are_bytes_equal.c -o are_bytes_equal
+./are_bytes_equal data1.txt 0 data2.txt 0
+dcc are_bytes_equal.c -o are_bytes_equal
+./are_bytes_equal data1.txt 0 data2.txt 0
+./are_bytes_equal data1.txt 0 data2.txt 0
+dcc are_bytes_equal.c -o are_bytes_equal
+./are_bytes_equal data1.txt 0 data2.txt 0
+dcc are_bytes_equal.c -o are_bytes_equal
+./are_bytes_equal data1.txt 0 data2.txt 0
+dcc are_bytes_equal.c -o are_bytes_equal
+./are_bytes_equal data1.txt 0 data2.txt 0
+./are_bytes_equal data1.txt 0 data2.txt 33
+./are_bytes_equal data1.txt 454 data2.txt 454
+./are_bytes_equal data1.txt 454 data3.txt 454
+1521 autotest are_bytes_equal
+give cs1521 test09_are_bytes_equal are_bytes_equal.c
+dcc time_travelling_files.c -o time_travelling_files
+touch a b c d
+./time_travelling_files a b c d
+touch a -a -d "+10 days"
+touch b -m -d "next Friday"
+./time_travelling_files a b c d
+touch c -m -d "-1 year"
+touch d -a -d "3 hours ago"
+./time_travelling_files a b c d
+touch c -m -d "now + 5 min"
+./time_travelling_files a b c d
+dcc time_travelling_files.c -o time_travelling_files
+1521 autotest time_travelling_files
+give cs1521 test09_time_travelling_files time_travelling_files.c
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio/
+make
+1521 autotest stdio subset0 subset1 subset2 subset3 
+echo "::sshfs:`echo TTY`:`tty`"
+man 2 read
+man 2 write
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+man 2 write
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio/
+make subset3
+make subset3
+make subset3
+1521 autotest stdio subset3
+give cs1521 ass2_stdio cs1521_stdio.c
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio/
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+mkdir Week10
+cd Week10
+mkdir Lec
+cd Lec
+code contains_byte_stdio.c
+code print_to_start.c
+man 3 rename
+code over_write_last_byte_stdio.c
+man 3 fseek
+code check_metadata.c
+man 7 inode
+man -k
+code contains_lowercase.c
+code dir_search.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week10/Lec
+man 3 stat
+man 2 stat
+man 3 stat
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week10
+mkdir lab10
+cd lab10
+1521 fetch lab10
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week10/Lec
+man 2 snprintf
+man 3 snprintf
+code recursive_dir_search.c
+code posix_grep.c
+cd COMP1521/Week10/lab10/
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week10/lab10
+dcc compile_c_files.c -o compile_c_files
+ls -1
+./compile_c_files file_sizes.c file_modes.c
+dcc compile_c_files.c -o compile_c_files
+dcc compile_c_files.c -o compile_c_files
+ls -1
+./compile_c_files file_sizes.c file_modes.c
+1521 autotest compile_c_files
+give cs1521 lab10_compile_c_files compile_c_files.c
+make
+make fix_race
+1521 autotest fix_race
+give cs1521 lab10_fix_race fix_race.c
+make fix_deadlock
+1521 autotest fix_deadlock
+give cs1521 lab10_fix_deadlock fix_deadlock.c
+make thread_chain
+./thread_chain
+1521 autotest thread_chain
+give cs1521 lab10_thread_chain thread_chain.c
+cp compile_c_files.c compile_if_needed.c
+code compile_if_needed.c
+cp compile_c_files.c compile_if_needed.c
+make compile_if_needed.c
+make compile_if_needed
+make compile_if_needed
+1521 autotest compile_if_needed
+give cs1521 lab10_compile_if_needed compile_if_needed.c
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week10
+ls
+mkdir test10
+cd test10
+1521 fetch test10
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week10/test10
+man 2 stat
+man 7 indoe
+man 7 inode
+man 2 stat
+dcc unique_files.c -o unique_files
+./unique_files
+./unique_files unique_files
+dcc unique_files.c -o unique_files
+./unique_files
+./unique_files unique_files
+./unique_files unique_files.c unique_files unique_files.c
+rm -f ?; touch a b c
+ln a d; ln a e; ln b f; ln c g; ln b h
+./unique_files a g d f h b c e
+1521 autotest unique_files
+give cs1521 test10_unique_files unique_files.c
+man 3 posix_spawn
+dcc simple_xargs.c -o simple_xargs
+./simple_xargs /usr/bin/wc
+data1.txt
+dcc simple_xargs.c -o simple_xargs
+1521 autotest simple_xargs
+man 2 strcspn
+man 3 strcspn
+give cs1521 test10_simple_xargs simple_xargs.c
+man 2 pthread_create
+man 3 pthread_create
+make costly_addition
+time ./costly_addition 40
+1521 autotest costly_addition
+give cs1521 test10_costly_addition costly_addition.c
+python3
+cd COMP1521/Week1
+ls
+mkdir lab01_rev
+cd lab01_rev/
+1521 fetch lab01
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week1
+ls
+mkdir revision01
+cd revision01
+1521 fetch revision01
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week1/revision01
+dcc change_colour.c -o change_colour
+./change_colour
+./change_colour
+./change_colour
+./change_colour
+dcc change_colour.c -o change_colour
+./change_colour
+dcc change_colour.c -o change_colour
+dcc change_colour.c -o change_colour
+dcc change_colour.c -o change_colour
+dcc change_colour.c -o change_colour
+dcc change_colour.c -o change_colour
+dcc change_colour.c -o change_colour
+dcc change_colour.c -o change_colour
+1521 autotest c_revision_change_colour
+dcc change_colour_2.c -o change_colour_2
+1521 autotest c_revision_change_colour_2
+cd COMP1521/Week1
+ls
+cd revision01/
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week1/revision01
+man 3 malloc
+dcc malloc_array.c test_malloc_array.c -o malloc_array
+dcc malloc_array.c test_malloc_array.c -o malloc_array
+make daily_avg_temp
+./daily_avg_temp
+ls
+dcc daily_avg_temp.c -o daily_avg_temp
+dcc daily_avg_temp.c -o daily_avg_temp
+1521 autotest c_revision_daily_avg_temp
+dcc clamp_string.c test_clamp_string.c -o clamp_string
+./clamp_string
+1521 fetch-activity c_revision_clamp_string
+dcc clamp_string.c test_clamp_string.c -o clamp_string
+./clamp_string
+./clamp_string
+1521 fetch-activity c_revision_malloc_array
+ dcc malloc_array.c test_malloc_array.c -o malloc_array
+1521 autotest c_revision_malloc_array
+ dcc malloc_array.c test_malloc_array.c -o malloc_array
+1521 autotest c_revision_malloc_array
+ dcc malloc_array.c test_malloc_array.c -o malloc_array
+1521 autotest c_revision_malloc_array
+dcc clamp_string.c test_clamp_string.c -o clamp_string
+1521 autotest c_revision_clamp_string
+dcc clamp_string.c test_clamp_string.c -o clamp_string
+1521 autotest c_revision_clamp_string
+1521 fetch-activity c_revision_remove_file_suffix
+man 3 fgets
+dcc remove_file_suffix.c -o remove_file_suffix
+dcc remove_file_suffix.c -o remove_file_suffix
+1521 autotest c_revision_remove_file_suffix
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2/lab02_rev
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2/lab02_rev
+1521 autotest count
+1521 autotest seven_eleven
+1521 autotest seven_eleven
+1521 autotest seven_eleven
+1521 autotest seven_eleven
+1521 autotest seven_eleven
+1521 autotest sequence
+1521 autotest sequence
+1521 autotest sequence
+1521 autotest sequence
+1521 autotest sequence
+1521 autotest tetrahedral
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week3
+k[2~ls
+ls
+mkdir lab03_rev
+1521 fetch lab03
+code .
+ls
+rm print_bigger.c print_bigger.s numbers2.txt unordered.c unordered.s sorted.txt swap_numbers.c swap_numbers.s 42.s 42.instructions add.instructions print_for_challenge.instructions print10.instructions sum_100_squares.instructions print_for_challenge.s unmips.s unmips.c unmips_examples.txt
+ls
+rm numbers1.txt 
+ls
+cd lab03_rev/
+1521 fetch lab03
+ls
+code .
+1521 autotest print_bigger
+cd COMP1521/Week3/lab03_rev
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week3/lab03_rev
+1521 autotest unordered
+1521 autotest unordered
+1521 autotest unordered
+1521 autotest swap_numbers
+1521 autotest swap_numbers
+1521 autotest swap_numbers
+cd ..
+ls
+mkdir test03_rev
+cd test03_rev/
+1521 fetch test03
+code .
+1521 autotest min
+1521 autotest min
+1521 autotest not13
+1521 autotest not13
+1521 autotest square
+cd COMP1521/Week4
+ls
+mkdir lab04_rev
+cd lab04_rev/
+1521 fetch lab04
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/lab04_rev
+1521 autotest lookup
+1521 autotest lookup
+1521 autotest sieve
+1521 autotest sieve
+1521 autotest sieve
+1521 autotest mathematics
+cd COMP1521/Week4/lab04_rev
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+python3
+cd COMP1521/Week5
+ls
+mkdir lab05_rev
+cd lab05_rev/
+ls
+1521 fetch lab05
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5/lab05_rev
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5/lab05_rev
+python3
+python3
+cd COMP1521/Week5/lab05_rev/
+1521 autotest set_bits
+1521 autotest set_bits
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5/lab05_rev
+python3
+1521 autotest check_nth_bit
+1521 autotest check_nth_bit
+1521 autotest check_nth_bit
+1521 autotest check_nth_bit
+1521 autotest check_nth_bit
+1521 autotest check_nth_bit
+1521 autotest check_nth_bit
+1521 autotest check_nth_bit
+1521 autotest sixteen_in
+man 3 malloc
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5/lab05_rev/
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5/lab05_rev
+1521 autotest sixteen_out
+1521 autotest bcd
+cd COMP1521/Week5/lab05_rev
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week6/test06_rev
+code .
+echo "::sshfs:`echo TTY`:`tty`"

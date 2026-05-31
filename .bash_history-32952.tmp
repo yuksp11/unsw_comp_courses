@@ -1,0 +1,500 @@
+valgrind -q --leak-check=full ./testTreeSumOdds
+make
+valgrind -q --leak-check=full ./testTreeSumOdds
+valgrind -q --leak-check=full ./testTreeSumOdds
+valgrind -q --leak-check=full ./testTreeSumOdds
+valgrind -q --leak-check=full ./autotest 
+cd ..
+l;s
+ls
+cd BSTreeGetKth/
+ls
+make
+make
+make
+make
+make
+make
+make
+make
+make
+make
+make
+make
+make
+make
+valgrind -q --leak-check=full ./testBSTreeGetKth
+valgrind -q --leak-check=full ./testBSTreeGetKth
+valgrind -q --leak-check=full ./testBSTreeGetKth
+valgrind -q --leak-check=full ./autotest 
+cd ..
+ls
+cd TreeIsPerfectlyBalanced/
+ls
+make
+valgrind -q --leak-check=full ./testTreeIsPerfectlyBalanced
+valgrind -q --leak-check=full ./testTreeIsPerfectlyBalanced
+make
+valgrind -q --leak-check=full ./testTreeIsPerfectlyBalanced
+valgrind -q --leak-check=full ./testTreeIsPerfectlyBalanced
+make
+make
+valgrind -q --leak-check=full ./testTreeIsPerfectlyBalanced
+make
+make
+valgrind -q --leak-check=full ./testTreeIsPerfectlyBalanced
+valgrind -q --leak-check=full ./testTreeIsPerfectlyBalanced
+valgrind -q --leak-check=full ./testTreeIsPerfectlyBalanced
+make
+valgrind -q --leak-check=full ./testTreeIsPerfectlyBalanced
+valgrind -q --leak-check=full ./autotest 
+make
+valgrind -q --leak-check=full ./autotest 
+make
+valgrind -q --leak-check=full ./autotest 
+make
+valgrind -q --leak-check=full ./autotest 
+cd ..
+ls
+cd TreeCopy/
+make
+make
+make
+valgrind -q --leak-check=full ./testTreeCopy
+valgrind -q --leak-check=full ./testTreeCopy
+valgrind -q --leak-check=full ./testTreeCopy
+make
+make
+valgrind -q --leak-check=full ./testTreeCopy
+make
+valgrind -q --leak-check=full ./testTreeCopy
+make
+valgrind -q --leak-check=full ./testTreeCopy
+make
+valgrind -q --leak-check=full ./testTreeCopy
+valgrind -q --leak-check=full ./autotest 
+make
+valgrind -q --leak-check=full ./autotest 
+make
+valgrind -q --leak-check=full ./testTreeCopy
+valgrind -q --leak-check=full ./autotest 
+valgrind -q --leak-check=full ./autotest 
+valgrind -q --leak-check=full ./testTreeCopy
+valgrind -q --leak-check=full ./testTreeCopy
+valgrind -q --leak-check=full ./testTreeCopy
+mKE
+make
+valgrind -q --leak-check=full ./testTreeCopy
+valgrind -q --leak-check=full ./autotest 
+echo "::sshfs:`echo TTY`:`tty`"
+ls
+cd COMP2521/Week7
+ls
+cd Lab07/
+ls
+cd ../..
+cd Week8/Lab08/
+ls
+code Graph.h
+code Graph.c
+ls
+cd depthFirstSearch/
+make
+make
+make
+make
+make
+valgrind -q --leak-check=full ./testDepthFirstSearch
+valgrind -q --leak-check=full ./autotest 
+make
+cd ..
+cd breadthFirstSearch/
+make
+make
+valgrind -q --leak-check=full ./testBreadthFirstSearch
+make
+valgrind -q --leak-check=full ./testBreadthFirstSearch
+make
+valgrind -q --leak-check=full ./testBreadthFirstSearch
+make
+make
+make
+valgrind -q --leak-check=full ./testBreadthFirstSearch
+mske
+make
+valgrind -q --leak-check=full ./testBreadthFirstSearch
+make
+valgrind -q --leak-check=full ./testBreadthFirstSearch
+valgrind -q --leak-check=full ./testBreadthFirstSearch
+valgrind -q --leak-check=full ./testBreadthFirstSearch
+valgrind -q --leak-check=full ./autotest 
+cd ..
+ls
+cd shortestDistance/
+ls
+make
+make
+valgrind -q --leak-check=full ./testShortestDistance
+valgrind -q --leak-check=full ./autotest 
+cd ..
+ls
+cd numReachable/
+make
+valgrind -q --leak-check=full ./testNumReachable
+make
+make
+valgrind -q --leak-check=full ./testNumReachable
+valgrind -q --leak-check=full ./testNumReachable
+make
+make
+valgrind -q --leak-check=full ./testNumReachable
+make
+mamke
+make
+valgrind -q --leak-check=full ./testNumReachable
+valgrind -q --leak-check=full ./testNumReachable
+valgrind -q --leak-check=full ./testNumReachable
+make
+make
+valgrind -q --leak-check=full ./testNumReachable
+make
+valgrind -q --leak-check=full ./testNumReachable
+valgrind -q --leak-check=full ./autotest 
+cd ..
+ls
+cd furthestReachable/
+make
+valgrind -q --leak-check=full ./testFurthestReachable
+valgrind -q --leak-check=full ./testFurthestReachable
+make
+make
+make
+make
+valgrind -q --leak-check=full ./testFurthestReachable
+make
+make
+valgrind -q --leak-check=full ./testFurthestReachable
+valgrind -q --leak-check=full ./autotest 
+cd ..
+ls
+cd hasCycle/
+make
+make
+make
+valgrind -q --leak-check=full ./testHasCycle
+valgrind -q --leak-check=full ./testHasCycle
+make
+valgrind -q --leak-check=full ./autotest 
+make
+valgrind -q --leak-check=full ./autotest 
+cd ..
+ls
+cd numWithin/
+make
+makje
+make
+make
+valgrind -q --leak-check=full ./testNumWithin
+make
+valgrind -q --leak-check=full ./testNumWithin
+valgrind -q --leak-check=full ./autotest 
+valgrind -q --leak-check=full ./testNumWithin
+cd ../..
+ls
+mkdir SampleExam
+ls
+cd SampleExam/
+unzip /web/cs2521/22T2/exams/sample/downloads/files.zip
+ls
+make
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP2521/Practice_exercises/
+ls
+cd Graphs/
+ls
+cd depthFirstSearch/
+ls
+code depthFirstSearch.c 
+code Graph.c
+code Graph.h
+code depthFirstSearch.c 
+cd ..
+cd Week8
+cd Lab08/
+ls
+code planner.
+code planner.c
+code Graph.c
+ls
+cd q9
+ls
+make
+make
+make
+make
+make
+make
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+cd ../q10
+make
+valgrind -q --leak-check=full ./testMaxDiff < tests/input1.txt
+valgrind -q --leak-check=full ./testMaxDiff < tests/input2.txt
+cd ..
+cd q9
+ls
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+valgrind -q --leak-check=full ./testZipList < tests/input2.txt
+valgrind -q --leak-check=full ./testZipList < tests/input3.txt
+cd COMP2521/
+ls
+mkdir exam
+cd exam
+unzip /web/cs2521/22T2/exams/final/downloads/files.zip
+ls
+give cs2521 exam_q1 q1.txt
+give cs2521 exam_q2 q2.txt
+make
+give cs2521 exam_q3 q3.txt
+give cs2521 exam_q4 q4.txt
+give cs2521 exam_q5 q5.txt
+give cs2521 exam_q6 q6.txt
+give cs2521 exam_q7 q7.txt
+give cs2521 exam_q8 q8.txt
+give cs2521 exam_q9 q9.txt
+l
+ls
+cd q10
+ls
+make
+make
+valgrind -q --leak-check=full ./testFlas < tests/input1.txt 
+make
+valgrind -q --leak-check=full ./testFlas < tests/input1.txt 
+make
+valgrind -q --leak-check=full ./testFlas < tests/input1.txt 
+make
+valgrind -q --leak-check=full ./testFlas < tests/input1.txt 
+give cs2521 exam_q10 flas.c
+ls
+valgrind -q --leak-check=full ./testFlas < tests/input1.txt 
+give cs2521 exam_q10 flas.c
+cd ../q11
+make
+make
+make
+make
+make
+make
+make
+make
+give cs2521 exam_q11 maxDegreeDiff.c
+cd ..
+ls
+cd q13
+give cs2521 exam_q13 minDiff.c
+ls
+cd COMP2521/
+ls
+cd ..
+git clone git@github.com:yuksp11/cs_courses.git
+ls
+cd Documents/
+ls
+ls
+cd ..
+ls
+cd ..
+ls
+cd z5324137/
+ls
+cd Desktop/
+ls
+cd ..
+cd D
+cd Downloads/
+ls
+cd ..
+cd Public/
+ls
+cd ..
+cd Documents/
+mkdir COMP1521
+ls
+cd COMP1521/
+ls
+mkdir Week1
+cd Week1/
+ls
+cd Documents/
+ls
+cd COMP1521/
+ls
+cd Week1/
+ls
+mkdir lab01
+cd lab01
+1521 fetch lab01
+ls
+cd no_vowels.
+code no_vowels.
+ls
+cd Documents/
+ls
+cd COMP1521/comp1521
+cd COMP1521
+ls
+cd Week1/
+ls
+cd lab01/
+ls
+cd no_vowels.
+cd no_vowels.c
+code no_vowels.c
+./no_vowels
+./no_vowels.c
+dcc ./no_vowels.c -o no_vowels
+dcc ./no_vowels.c -o no_vowels
+dcc ./no_vowels.c -o no_vowels
+dcc ./no_vowels.c -o no_vowels
+Hello, World!
+h
+ls
+cd no_vowels.c
+code no_vowels.c
+./no_vowels
+echo "Peter Piper picked a peck of pickled peppers." > input
+./no_vowels < input
+./no_vowels 
+dcc no_vowels.c -o no_vowels
+1521 autotest no_vowels
+give cs1521 lab01_no_vowels no_vowels.c
+code no_uppercase.c
+ls
+ls Documents/
+cd Co
+cd COMP
+cd COMP15
+cd Documents/
+cd COMP1521/
+ls
+cd Week1/
+ls
+cd ../../..
+ls
+cd Documents/
+ls
+mv Documents/COMP1521
+cd ..
+mv Documents/COMP1521
+ls
+mv Documents/COMP1521 .
+ls
+cd Documents/
+ls
+cd ..
+ls
+cd COMP1521
+LS
+ls
+cd Week1/
+ls
+cd lab01/
+ls
+cd no_vowels.c
+rm no_vowels
+ls
+cd no_vowels.c
+code no_vowels.c
+ls
+code no_vowels.c
+open no_vowels.c
+ls
+code no_vowels.c
+echo "::sshfs:`echo TTY`:`tty`"
+ls
+cd COMP1521
+ls
+cd Week1/lab01/
+ls
+code no_vowels.c
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"

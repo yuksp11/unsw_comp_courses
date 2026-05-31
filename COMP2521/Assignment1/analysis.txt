@@ -1,0 +1,180 @@
+
+========================================================================
+                          Complexity Analysis
+========================================================================
+
+NOTE:
+- Your time complexities should be in big-O notation.
+- For operations that involve only one set, your time complexities should
+  be in terms of n, where n is the number of elements in the set.
+- For operations that involve two sets, your time complexities should be in
+  terms of n and m, where n and m are the number of elements in each of the
+  sets respectively.
+
+
+--------
+SetUnion
+--------
+
+Worst case complexity:  O(nlogn+mlog(n*m))
+
+Explanation: 
+- SetNew() has a worst case time complexity of 1
+- For s1, MergeTree():
+  - For the SetInsert() part, a node being inserted into an 
+    AVL Tree has a time complexity of O(logn) as mentioned
+    in lectures. 
+  - MergeTree() traverses through n nodes of the tree and is inserting
+    simultaneously, hence it becomes O(nlogn)
+- For s2, MergeTree() behaves the same way, except the worst case time
+complexity is mlogm + mlogn as it still needs to traverse logn because
+the new set already contains n nodes inserted into an AVL tree
+- The worst case time complexity is then O(nlogn+mlogm+mlogn), simplifying it
+becomes O(nlogn+mlog(n*m)) using log laws
+
+
+---------------
+SetIntersection
+---------------
+
+Worst case complexity: O(nlog(n*m))
+
+Explanation: 
+- SetNew() has a worst case time complexity of 1
+- IntersectTree():
+  - SearchTree() has a worst case time complexity of O(logm) since 
+    it is being performed in a balanced AVL tree as established in 
+    the lectures
+  - SetInsert() O(logn) as mentioned above
+  - But since IntersectTree() traverses through the entire s1 of n nodes
+    while it is searching s2 and inserting in new, the worst case time complexity
+    will be (searching+inserting)*n = (logm + logn)*n 
+  - Overall simplifying: O(nlog(n*m))
+
+
+-------------
+SetDifference
+-------------
+
+Worst case complexity: O(nlog(n*m))
+
+Explanation: 
+- SetNew() has a worst case time complexity of 1
+- DifferenceTrees():
+  - SearchTree() has a worst case time complexity of O(logm) since 
+    it is being performed in a balanced AVL tree as established in 
+    the lectures
+  - SetInsert() O(logn) as mentioned above
+  - But since DifferenceTrees() traverses through the entire s1 of n nodes
+    while it is searching s2 and inserting in new, the worst case time complexity
+    will be (searching+inserting)*n = (logm + logn)*n 
+  - Overall simplifying: O(nlog(n*m))
+
+---------
+SetEquals
+---------
+
+Worst case complexity: O(n + nlog(n*m))
+
+Explanation: 
+- SetDifference() has a worst case time complexity of O(nlog(n*m))
+  as mentioned above. 
+- SetSize():
+  - NumNodesTree() has a worst case time complexity of O(n) as it 
+    traverses through all nodes in a tree
+- SetFree() has to traverse through all the nodes to free them hence
+  having a worst time complexity of O(n)
+- Adding all the worst time complexities together gives 2n + nlog(n*m)
+- Simplifying that gives O(n + nlog(n*m))
+
+
+
+---------
+SetSubset
+---------
+
+Worst case complexity: O(n+m+nlog(n*m))
+
+Explanation: 
+- SetSize for s1 is O(n) traversing through all the nodes
+- SetSize for s2 is O(m)
+- SetIntersection() is O(nlog(n*m)) as mentioned above
+- SetSize(compare) and SetFree(compare) would have the worst time complexities
+  of O(n) each if the intersection of the 2 sets is everything that is 
+  in s1. 
+- Adding all of them together we get:
+  - nlog(n*m)+(n+m)+(n+m)+n
+  - Simplifying them we get n+m+nlog(n*m)
+
+
+
+
+--------
+SetFloor
+--------
+
+Worst case complexity: O(logn)
+
+
+Explanation: 
+- FloorTree():
+  - Worst case if the tree has to be traversed to find the largest node
+    which will be O(logn) in an AVL tree
+
+
+----------
+SetCeiling
+----------
+
+Worst case complexity: O(logn)
+
+Explanation: 
+- CeilingTree():
+  - Worst case if the tree has to be traversed to find the smallest node
+    which will be O(logn) in an AVL tree
+
+
+========================================================================
+               Design Documentation for Cursor Operations
+========================================================================
+
+If you completed the cursor operations, you must explain the design and
+implementation of your solution here.
+
+-------------
+SetCursorNew
+-------------
+
+Worst case complexity: O(logn)
+
+Explanation: 
+- Considering the worst time complexity of MinValueNode(), it traverses
+  through the longest height of the balanced AVL tree to get to the 
+  minimum node on the most left hand side of the tree
+- This time complexity would be O(logn)
+
+
+--------------
+SetCursorFree
+--------------
+
+Worst case complexity: O(logn)
+
+Explanation: 
+- Calls SetFree which has a worst time complexity of O(logn) as it 
+  traverses through an AVL tree
+
+--------------
+SetCursorNext
+--------------
+
+Worst case complexity: O(1)
+
+Explanation: 
+- Does not call on other functions hence has a worst time complexity
+  of O(1)
+
+
+
+
+

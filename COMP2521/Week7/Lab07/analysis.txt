@@ -1,0 +1,24 @@
+
+NOTE:
+- Your time complexities should be expressed in big-O notation and be in
+  terms of n, where n is the number of cells in the maze.
+
+============
+  solveBfs
+============
+
+- Worst case time complexity: O(n)
+
+- Explanation: Every cell in the maze is being searched to find the exit.
+Total number of cells is n so the worst case time complexity is O(n).
+- While loop and free ones
+
+
+============
+  solveDfs
+============
+
+- Worst case time complexity: O(n)
+
+- Explanation: Every cell in the maze is being searched to find the exit.
+Total number of cells is n so the worst case time complexity is O(n),

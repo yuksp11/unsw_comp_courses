@@ -1,0 +1,5 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory '/import/kamen/4/z5324137/COMP2521/Assignment2'
+gcc -Wall -Werror -g -o game game.c Agent.c Map.c
+make: Leaving directory '/import/kamen/4/z5324137/COMP2521/Assignment2'
+ 

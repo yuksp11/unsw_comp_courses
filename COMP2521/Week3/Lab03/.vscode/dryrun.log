@@ -1,0 +1,8 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory '/import/kamen/4/z5324137/COMP2521/Week3/Lab03'
+gcc -Wall -Werror -g -o sortIntList sortIntList.c IntList.c
+ 
+gcc -Wall -Werror -g -o benchmarkArrayQueue benchmarkQueue.c ArrayQueue.c
+gcc -Wall -Werror -g -o benchmarkCircularArrayQueue benchmarkQueue.c CircularArrayQueue.c
+make: Leaving directory '/import/kamen/4/z5324137/COMP2521/Week3/Lab03'
+ 

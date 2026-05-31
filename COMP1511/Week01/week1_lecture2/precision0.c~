@@ -1,0 +1,8 @@
+#include <stdio.h>
+
+int main(void) {
+    // 0.1 can not be precisely represented as a double
+    double a = 0.1;
+    double b = 1 - (a + a + a + a + a + a + a + a + a + a);
+    
+    

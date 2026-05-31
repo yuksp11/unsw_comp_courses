@@ -1,0 +1,20 @@
+// Dice Range
+// Reads the number of sides on a set of dice and how many of them are being rolled
+// It then outputs the range of possible totals that these dice can produce as well as the average value
+// by YUKTHA SRI PATHI (z5324137)
+
+#include <stdio.h>
+
+int main(void) {
+    int sides, dice_number;
+    printf("Enter the number of sides on your dice: ");
+    scanf("%d\n", &sides);
+    printf("Enter the number of dice being rolled: ");
+    scanf("%d\n",&dice_number);
+    int min, max;
+    max = sides * dice_number
+    printf("Your dice range is %d to %d.\n",dice_number, max);
+    average = (dice_number + max)/2
+    printf("The average value is %.6lf
+    
+    

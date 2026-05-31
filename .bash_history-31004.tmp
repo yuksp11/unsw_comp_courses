@@ -1,0 +1,500 @@
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+make
+valgrind -q --leak-check=full ./testZipList < tests/input1.txt
+valgrind -q --leak-check=full ./testZipList < tests/input2.txt
+valgrind -q --leak-check=full ./testZipList < tests/input3.txt
+cd COMP2521/
+ls
+mkdir exam
+cd exam
+unzip /web/cs2521/22T2/exams/final/downloads/files.zip
+ls
+give cs2521 exam_q1 q1.txt
+give cs2521 exam_q2 q2.txt
+make
+give cs2521 exam_q3 q3.txt
+give cs2521 exam_q4 q4.txt
+give cs2521 exam_q5 q5.txt
+give cs2521 exam_q6 q6.txt
+give cs2521 exam_q7 q7.txt
+give cs2521 exam_q8 q8.txt
+give cs2521 exam_q9 q9.txt
+l
+ls
+cd q10
+ls
+make
+make
+valgrind -q --leak-check=full ./testFlas < tests/input1.txt 
+make
+valgrind -q --leak-check=full ./testFlas < tests/input1.txt 
+make
+valgrind -q --leak-check=full ./testFlas < tests/input1.txt 
+make
+valgrind -q --leak-check=full ./testFlas < tests/input1.txt 
+give cs2521 exam_q10 flas.c
+ls
+valgrind -q --leak-check=full ./testFlas < tests/input1.txt 
+give cs2521 exam_q10 flas.c
+cd ../q11
+make
+make
+make
+make
+make
+make
+make
+make
+give cs2521 exam_q11 maxDegreeDiff.c
+cd ..
+ls
+cd q13
+give cs2521 exam_q13 minDiff.c
+ls
+cd COMP2521/
+ls
+cd ..
+git clone git@github.com:yuksp11/cs_courses.git
+ls
+cd Documents/
+ls
+ls
+cd ..
+ls
+cd ..
+ls
+cd z5324137/
+ls
+cd Desktop/
+ls
+cd ..
+cd D
+cd Downloads/
+ls
+cd ..
+cd Public/
+ls
+cd ..
+cd Documents/
+mkdir COMP1521
+ls
+cd COMP1521/
+ls
+mkdir Week1
+cd Week1/
+ls
+cd Documents/
+ls
+cd COMP1521/
+ls
+cd Week1/
+ls
+mkdir lab01
+cd lab01
+1521 fetch lab01
+ls
+cd no_vowels.
+code no_vowels.
+ls
+cd Documents/
+ls
+cd COMP1521/comp1521
+cd COMP1521
+ls
+cd Week1/
+ls
+cd lab01/
+ls
+cd no_vowels.
+cd no_vowels.c
+code no_vowels.c
+./no_vowels
+./no_vowels.c
+dcc ./no_vowels.c -o no_vowels
+dcc ./no_vowels.c -o no_vowels
+dcc ./no_vowels.c -o no_vowels
+dcc ./no_vowels.c -o no_vowels
+Hello, World!
+h
+ls
+cd no_vowels.c
+code no_vowels.c
+./no_vowels
+echo "Peter Piper picked a peck of pickled peppers." > input
+./no_vowels < input
+./no_vowels 
+dcc no_vowels.c -o no_vowels
+1521 autotest no_vowels
+give cs1521 lab01_no_vowels no_vowels.c
+code no_uppercase.c
+ls
+ls Documents/
+cd Co
+cd COMP
+cd COMP15
+cd Documents/
+cd COMP1521/
+ls
+cd Week1/
+ls
+cd ../../..
+ls
+cd Documents/
+ls
+mv Documents/COMP1521
+cd ..
+mv Documents/COMP1521
+ls
+mv Documents/COMP1521 .
+ls
+cd Documents/
+ls
+cd ..
+ls
+cd COMP1521
+LS
+ls
+cd Week1/
+ls
+cd lab01/
+ls
+cd no_vowels.c
+rm no_vowels
+ls
+cd no_vowels.c
+code no_vowels.c
+ls
+code no_vowels.c
+open no_vowels.c
+ls
+code no_vowels.c
+echo "::sshfs:`echo TTY`:`tty`"
+ls
+cd COMP1521
+ls
+cd Week1/lab01/
+ls
+code no_vowels.c
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+ls
+cd COMP1521/Week1/lab01/
+ls
+code my_args.
+code my_args.c
+code arg_stats.c
+dcc arg_stats.c -o arg_stats
+./arg_stats
+./arg_stats 1
+man 3 atoi
+dcc arg_stats.c -o arg_stats
+dcc arg_stats.c -o arg_stats
+./arg_stats 1
+./arg_stats
+./arg_stats 1 2 3 4 5 6 7 8 9
+./arg_stats 9 8 7 6 1 2 3 5 4
+./arg_stats 1 9 1 9 1 9
+1521 autotest arg_stats
+give cs1521 lab01_arg_stats arg_stats.c
+code collatz.c
+dcc collatz.c -o collatz
+dcc collatz.c -o collatz
+dcc collatz.c -o collatz
+dcc collatz.c -o collatz
+dcc collatz.c -o collatz
+./collatz 
+./collatz 1
+./collatz 12
+dcc collatz.c -o collatz
+dcc collatz.c -o collatz
+./collatz 
+./collatz 1
+./collatz 12
+./collatz 10
+1521 autotest collatz
+dcc collatz.c -o collatz
+./collatz 
+./collatz 1
+./collatz 12
+./collatz 10
+1521 autotest collatz
+give cs1521 lab01_collatz collatz.c
+code fibonacci.c
+ls
+cd COMP1521/Week1/lab01
+ls
+code fibonacci.c
+code no_vowels.c
+dcc fibonacci.c -o fibonacci
+dcc fibonacci.c -o fibonacci
+dcc fibonacci.c -o fibonacci
+./fibonacci
+dcc fibonacci.c -o fibonacci
+./fibonacci 
+1521 autotest fibonacci
+./fibonacci 
+32
+./fibonacci 
+give cs1521 lab01_fibonacci fibonacci.c
+code bad_pun.c 
+ls
+code bad_pun.s
+ls
+1521 mipsy bad_pun.s
+1521 autotest bad_pun
+give cs1521 lab01_bad_pun bad_pun.s
+code gaussian_sum.c
+ls
+echo "::sshfs:`echo TTY`:`tty`"
+ls COMP1521
+cd Week1/lab1
+ld
+ls
+cd COMP1521/Week1/lab01/
+ls
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+mkdir Week2
+ls
+cd Week2
+ls
+mkdir Lec
+cd Lec/
+ls
+code array_bytes_indexes.c
+code array_bytes_indexes.s
+code array_bytes_indexes.simple.c
+code array_words_indexes.c
+code array_words_indexes.s
+code array_words_indexes.simple.c
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2/Lec/
+ls
+code flag.c
+code flag.s
+code flag.simple.c
+code print_2d_int.c
+code print_2d_int.s
+code print_2d_int.simple.c
+cd ..
+cd ..
+cd Week1/lab01/
+ls
+cd ../../Week2/L
+cd ../../Week2
+ls
+cd Lec/
+ls
+code Makefile
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2/Lec/
+code sizeof_structs.c
+code simple_struct.c
+code simple_struct.s
+code struct.c
+code struct.s
+cd ../..
+cd ..
+ls
+cd ..
+ls
+cd z5425053
+ls
+cd ..
+cd ..
+ls
+cd ..
+ls
+cd kamen/4
+ls
+cd z5324137
+ls
+cd COMP1521
+ls
+cd Week2
+ls
+cd Lec/
+ls
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2
+ls
+mkdir lab02
+cd lab02/
+ls
+1521 fetch lab02
+ls
+code grade.s
+cd COMP1521/Week2/lab02/
+ls
+code grade.c
+code grade.c
+code count.c
+1521 mipsy grade.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2/lab02/
+ls
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s89
+1521 mipsy grade.s89
+1521 mipsy grade.s
+1521 autotest grade
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+give cs1521 lab02_grade grade.s
+code count.s
+ls
+1521 mipsy count.s
+1521 mipsy count.s
+1521 mipsy count.s
+1521 mipsy count.s
+1521 autotest count
+give cs1521 lab02_count count.s
+code seven_eleven.c
+code seven_eleven.s
+ls
+1521 autotest count
+give cs1521 lab02_count count.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 autotest seven_eleven
+give cs1521 lab02_seven_eleven seven_eleven.s
+code sequence.c
+code sequence.s
+code sequence.c
+1521 mipsy sequence.s
+1521 mipsy sequence.s
+1521 mipsy sequence.s
+1521 mipsy sequence.s
+1521 mipsy sequence.s'
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2/lab02/
+ls
+1521 mipsy sequence.s
+1521 mipsy sequence.s
+1521 mipsy sequence.s
+1521 autotest sequence
+1521 mipsy sequence.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week1/lab01/
+ls
+cd ../../Week2/lab02/
+ls
+1521 autotest sequence
+1521 autotest sequence
+1521 mipsy sequence.s
+1521 mipsy sequence.s
+give cs1521 lab02_sequence sequence.s
+ls
+code tetrahedral.s
+code tetrahedral.c
+1521 mipsy tetrahedral.s
+1521 mipsy tetrahedral.s
+1521 mipsy tetrahedral.s
+1521 mipsy tetrahedral.s
+1521 mipsy tetrahedral.s
+1521 autotest tetrahedral
+give cs1521 lab02_tetrahedral tetrahedral.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2/
+ls
+cd lec
+ls
+cd Lec
+ls
+cd ../..
+mkdir Week3
+cd Week3
+mkdir Lec
+cd Lec
+code read_array_words.c
+code read_array_words.s
+code modify_2d.c
+code modify_2d.s
+code Makefile

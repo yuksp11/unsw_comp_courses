@@ -1,0 +1,1 @@
+/web/cs1521/26T1/activities/min/files.ln/min.c

@@ -1,0 +1,62 @@
+Input      Initial    Number     AvgTime            AvgTime
+Size       Order      of Runs    for sortIntList    for sort
+10000      random     5        0.228sec           0.004sec
+10000      sorted     5           0sec               0sec
+10000      reverse    5           0sec               0sec
+20000      random     5       1.246sec           0.014sec
+20000      sorted     5       0.006sec               0sec
+20000      reverse    5       0.006sec           0.002sec
+50000      random     5      10.614sec           0.044sec
+50000      sorted     5       0.018sec           0.018sec
+50000      reverse    5        0.02sec            0.02sec
+100000     random     5       47.29sec           0.074sec
+100000     sorted     5       0.048sec            0.04sec
+100000     reverse    5       0.048sec           0.044sec
+200000     sorted     5        0.08sec            0.09sec
+200000     reverse    5       0.084sec           0.102sec
+1000000    sorted     5       0.298sec           0.314sec
+1000000    reverse    5         0.3sec           0.368sec
+2000000    sorted     5       0.546sec           0.684sec
+2000000    reverse    5       0.552sec           0.772sec
+
+
+Explanation of timing results:
+The AvgTime for 'random' input type increases as the Input Size increases in a somewhat
+logarithmic fashion.
+The AvgTime for 'sorted' input type inceases at a very slow rate, taking about 0sec
+for the first few runs. This is because the program only needs to check if each 
+consecutive number is larger than the previous one and sorted. It does not need to 
+insert integers into the correct place to make the list sorted as done by 
+IntListInsertInOrder() in IntList.c. To insert the integers, have to loop
+through several 'for' loops to find the right place to insert the integers, hence
+it takes a longer time to sort 'random' than 'sorted'.
+The AvgTime taken for 'sorted' and 'reverse' are about the same and increase at a 
+similar rate. However, 'reverse' takes a slightly longer time than 'sorted' due
+to having to traverse the list and insert the number in a similar fashion;
+first place to last place, second place to second last place and so on. 
+Now comparing the AvgTime for sortIntList and sort;
+for 'random', sort is always significantly smaller than sortIntList.
+Until about 100000, sort is smaller than sortIntList(for all the input types), 
+however, after that, sort started to be more then sortIntList.
+This shows that for a larger input size, sortIntList is more effective than sort.
+
+
+Time complexity for random; O(n^2)
+-> Have to loop through the 'for' loop inside function 
+IntListSortedCopy() n number of times AND through the 
+'for' loop (n number of times) in the else statement in 
+function IntListInsertInOrder() which is called inside the 
+'for' loop in IntListSortedCopy(). The second 'for' loop
+is so that the wrongly ordered integers can be inserted 
+between the other integers in the correct place.
+
+Time complexity for sorted; O(n) 
+-> Still have to loop through (in the 'for' loop inside function 
+IntListSortedCopy()) the array, n number of times to check if sorted 
+
+Time complexity for reverse; O(n^2)
+-> It has a similar explanation to the 'random'
+time complexity
+
+
+

@@ -1,0 +1,6 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory '/import/kamen/4/z5324137/COMP2521/Practice_exercises/Graphs'
+make: Leaving directory '/import/kamen/4/z5324137/COMP2521/Practice_exercises/Graphs'
+ 
+make: *** No targets specified and no makefile found.  Stop.
+

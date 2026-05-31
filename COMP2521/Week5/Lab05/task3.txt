@@ -1,0 +1,23 @@
++ Harry
++ Luna
++ Ron
++ Hermione
++ Lavender
++ Neville 
++ Draco
++ Vincent
++ Gregory
+f Harry Luna
+f Harry Ron
+f Harry Hermione
+f Luna Neville
+f Ron Neville
+f Ron Lavender
+f Ron Hermione
+f Hermione Lavender
+f Hermione Draco
+f Hermione Neville
+f Draco Vincent
+f Draco Gregory
+f Vincent Gregory
+r Harry

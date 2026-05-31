@@ -1,0 +1,500 @@
+1521 mipsy square.s
+1521 mipsy square.s
+1521 mipsy square.s
+./square.c
+dcc square.c -o square
+./square
+./square
+1521 mipsy square.s
+1521 mipsy square.s
+1521 mipsy square.s
+1521 mipsy min.s
+1521 mipsy min.s
+1521 mipsy min.s
+1521 autotest min
+1521 mipsy not13.s
+1521 mipsy not13.s
+1521 mipsy not13.s
+1521 autotest not13
+1521 mipsy square.s
+4
+1521 mipsy square.s
+1521 mipsy square.s
+1521 autotest square
+1521 autotest min
+
+1521 autotest not13
+give cs1521 test03_not13 not13.s
+1521 autotest square
+give cs1521 test03_square square.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+mkdir -m 700 mips_metro
+ls
+cd mips_metro/
+ls
+cd mips_metro
+1521 fetch mips_metro
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+cd mips_metro/
+ls
+1521 mipsy mips_metro.s
+./mips_metro
+dcc mips_metro.c -o mips_metro
+./mips_metro 
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+cd Week4
+ls
+ls
+mkdir Lec
+cd Lec
+ls
+mkdir bitwise
+cd bitwise
+ls
+1521 fetch lec
+1521 fetch week04
+1521 fetch 26T1/live/week_04/invalid_C
+code invalid1.c
+code invalid4.c
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4
+cd Lec
+code integer_types.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/week4/Lec
+cd COMP1521/Week4/Lec
+code integer_types.c
+code overflow_int.c
+code wrap_around_uint.c
+code char_bug.c
+code endian.c
+ls
+mkdir mips_examples
+cd mips_examples/
+code unsigned_arithmetic.s
+code endian.s
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/Lec
+ls
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/Lec
+ls
+cd bitwise/
+ls
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/Lec/bitwise
+ls
+code xor.c
+code shift_as_multiply.c
+code shift_bug.c
+code get_nth_bit.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/Lec/bitwise
+code is_odd.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/Lec/bitwise/
+ls
+code is_odd.s
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week3/lec
+cd COMP1521/Week3/Lec
+ls
+cd functions/
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/lab04
+ls
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 autotest mathematics
+1521 autotest mathematics
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 autotest mathematics
+give cs1521 lab04_mathematics mathematics.s
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/lab04
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/lab04
+ls
+1521 mipsy monster_mips.s
+1521 mipsy monster_mips.s
+1521 mipsy monster_mips.s
+1521 mipsy monster_mips.s
+1521 mipsy monster_mips.s
+1521 mipsy monster_mips.s
+1521 mipsy monster_mips.s
+1521 mipsy monster_mips.s
+1521 mipsy monster_mips.s
+1521 mipsy monster_mips.s
+1521 autotest monster_mips
+give cs1521 lab04_monster_mips monster_mips.s
+1521 mipsy constants.s provided.s main_simple.s polymipsism.s
+1521 mipsy constants.s provided.s main_duck.s polymipsism.s
+1521 mipsy constants.s provided.s main_simple.s polymipsism.s
+1521 mipsy constants.s provided.s main_simple.s polymipsism.s
+1521 mipsy constants.s provided.s main_duck.s polymipsism.s
+1521 mipsy constants.s provided.s main_simple.s polymipsism.s
+1521 mipsy constants.s provided.s main_duck.s polymipsism.s
+1521 autotest polymipsism
+give cs1521 lab04_polymipsism polymipsism.s
+cd COMP1521
+ls
+cd mips_metro/
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+cd mips_metro/
+ls
+./mips_metro
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+cd mips_metro/
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+ld
+cd COMP1521/Week4
+ls
+cd ..
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+ls
+1521 autotest mips_metro S1
+1521 autotest mips_metro S0
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+;ls
+ls
+1521 mipsy mips_metro.s
+1521 autotest mips_metro S1
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mip
+cd COMP1521/mips_metro/
+ls
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 autotest mips_metro S1
+1521 autotest mips_metro
+1521 autotest mips_metro main
+give cs1521 ass1_mips_metro mips_metro.s
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips
+cd COMP1521/mips_metro/
+ls
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+ls
+cd COMP1521/mips_metro/
+ls
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+ls
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 autotest mips_metro S2
+1521 autotest mips_metro S2
+1521 autotest mips_metro S2
+1521 autotest mips_metro main_S2_1
+1521 autotest mips_metro handle_command_S2_19_strict
+1521 autotest mips_metro display_game_S2_1
+1521 autotest mips_metro display_game_S2_2
+1521 autotest mips_metro display_game_S2_3
+1521 autotest mips_metro display_game_S2_0
+1521 autotest mips_metro display_game_S2_0_strict
+1521 autotest mips_metro display_game_S2_1_strict
+1521 autotest mips_metro display_game_S2_2_strict
+1521 autotest mips_metro display_game_S2_0_strict
+1521 autotest mips_metro display_game_S2_1_strict
+1521 autotest mips_metro display_game_S2_0_strict
+1521 autotest mips_metro display_game_S2_0_strict
+1521 autotest mips_metro display_game_S2_0_strict
+1521 autotest mips_metro display_game_S2_1_strict
+1521 autotest mips_metro display_game_S2_2_strict
+1521 autotest mips_metro S2
+1521 autotest mips_metro S2
+1521 autotest mips_metro S2
+give cs1521 ass1_mips_metro mips_metro.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4
+ls
+ls
+cd ..
+ls
+mkdir test04
+ls
+cd test04
+ls
+1521 fetch test04
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/test04
+;s
+ls
+dcc different10.c -o different10
+./different10
+./different10
+1521 mipsy different10.s
+1521 mipsy different10.s
+1521 mipsy different10.s
+1521 mipsy different10.s
+1521 mipsy different10.s
+1521 mipsy different10.s
+1521 mipsy different10.s
+./different10 
+1521 mipsy different10.s
+dcc not_negative.c -o not_negative.
+dcc not_negative.c -o not_negative
+./not_negative
+1521 mipsy not_negative
+1521 mipsy not_negative.s
+1521 mipsy not_negative.s
+dcc reverse_negative.c -o  reverse_negative
+./reverse_negative 
+1521 mipsy reverse_negative.s
+1521 mipsy reverse_negative.s
+1521 mipsy not_negative.s
+1521 mipsy not_negative.s
+1521 mipsy not_negative.s
+1521 autotest not_negative
+1521 mipsy reverse_negative.s
+1521 mipsy reverse_negative.s
+1521 autotest reverse_negative
+1521 mipsy different10.s
+1521 mipsy different10.s
+1521 autotest different10
+give cs1521 test04_not_negative not_negative.s
+give cs1521 test04_reverse_negative reverse_negative.s
+give cs1521 test04_different10 different10.s
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+ls
+1521 autotest mips_metro
+1521 autotest mips_metro
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 autotest mips_metro
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+ls
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 autotest mips_metro
+1521 autotest mips_metro S3
+1521 autotest mips_metro maybe_pick_new_chunk_S3
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+ls
+1521 mipsy mips_metro.s
+1521 autotest mips_metro maybe_pick_new_chunk_S3
+1521 autotest mips_metro maybe_pick_new_chunk_S3
+1521 autotest mips_metro
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+1521 autotest mips_metro
+1521 mipsy mips_metro.s
+1521 autotest mips_metro do_tick_S3
+1521 autotest mips_metro do_tick_S3
+1521 autotest mips_metro
+1521 mipsy mips_metro.s
+1521 mipsy mips_metro.s
+./mips_metro 
+1521 autotest mips_metro
+give cs1521 ass1_mips_metro mips_metro.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/mips_metro/
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+mkdir Week5
+cd Week5
+ls
+mkdir Lec
+ls
+cd Lec
+ls
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5/Lec
+ls
+code mips_bits_sol.s
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5
+ls
+cd lab05/
+ls
+dcc set_bits.c -o set_bits
+./set_bits 
+./set_bits 0
+./set_bits 255
+./set_bits 58
+1521 autotest set_bits
+give cs1521 lab05_set_bits set_bits.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5/lab05
+ls
+dcc check_nth_bit.c -o check_nth_bit
+./check_nth_bit 0 15
+./check_nth_bit 0 15
+./check_nth_bit 0 15
+dcc check_nth_bit.c -o check_nth_bit
+./check_nth_bit 0 15
+./check_nth_bit 6 15
+./check_nth_bit 0 1
+./check_nth_bit 10 1099
+1521 autotest check_nth_bit
+give cs1521 lab05_check_nth_bit check_nth_bit.c
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5/lab05
+ls
+dcc sixteen_in.c -o sixteen_in
+./sixteen_in 0000000000000000
+./sixteen_in 1111111111111111
+./sixteen_in 0011001100110011
+./sixteen_in 1111000011110000
+1521 autotest sixteen_in
+give cs1521 lab05_sixteen_in sixteen_in.c
+dcc sixteen_out.c -o sixteen_out
+./sixteen_out 0
+./sixteen_out -1
+./sixteen_out 13107
+./sixteen_out -3856
+1521 autotest sixteen_out
+give cs1521 lab05_sixteen_out sixteen_out.c
+echo "::sshfs:`echo TTY`:`tty`"
+COMP1521/Week5/lab05
+cd COMP1521/Week5/lab05
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5/lab05
+ls
+dcc bcd.c -o bcd
+./bcd 0x07
+./bcd 0x0102 
+./bcd 0x0402   
+1521 autotest bcd
+give cs1521 lab05_bcd bcd.c
+give cs1521 lab05_bcd bcd.c
+dcc packed_bcd.c -o packed_bcd
+./packed_bcd 0x42 
+./packed_bcd 0x9999
+./packed_bcd 0x42424242 
+1521 autotest packed_bcd
+give cs1521 lab05_packed_bcd packed_bcd.c
+// shifts right by 4 bits to go to next digit
+1521 autotest packed_bcd
+give cs1521 lab05_packed_bcd packed_bcd.c
+dcc bcd_add.c -o bcd_add
+./bcd_add 123456789123456789 123456789123456789
+./bcd_add 999999999999999999 1
+./bcd_add 777777777777777777777777777777777777 888888888888888888888888888888888888
+./bcd_add 987654321987654321987654321 98765987659876598765
+1521 autotest bcd_add
+give cs1521 lab05_bcd_add bcd_add.c
+code nuxi.s
+1521 mipsy nuxi.s
+1521 mipsy nuxi.s
+1521 mipsy nuxi.s
+1521 mipsy nuxi.s
+1521 autotest nuxi
+give cs1521 lab05_nuxi nuxi.s
+dcc bcd_arithmetic.c -p bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+./bcd_arithmetic 1123456789123456789 - 1123456789123456788
+./bcd_arithmetic 123456789123456789 '*' 123456789123456789
+./bcd_arithmetic 15241578780673678515622620750190521 / 123456789123456789
+./bcd_arithmetic 15241578780673678515622620750190521 / 123456789123456789
+./bcd_arithmetic 123456789 '*' 987654321 +  987654321 / 1234
+./bcd_arithmetic 14 / 5
+./bcd_arithmetic 15241578780673678515622620750190521 / 123456789123456789
+1521 autotest bcd_arithmetic
+1521 autotest bcd_arithmetic
+1521 autotest bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+1521 autotest bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+1521 autotest bcd_arithmetic
+give cs1521 lab05_bcd_arithmetic bcd_arithmetic.c
+echo "::sshfs:`echo TTY`:`tty`"

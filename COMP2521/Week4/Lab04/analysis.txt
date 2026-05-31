@@ -1,0 +1,38 @@
+
+NOTE:
+- Your time complexities should be expressed in big-O notation and be in
+  terms of n, where n is the size of the tree.
+
+==================
+  BSTreeNumLeaves
+==================
+
+- Worst case time complexity: O(n)
+
+- Explanation: The first 'if' statement has a time complexity of 1 and the 'else if' statement
+of 1 as well. The last 'else' statement has to loop through the entire tree to get to the
+leaves of the tree in the worst case situation if there are many nodes. Since the size of the
+entire tree is n, the time complexity is n. Overall, O(n+2) and after simplifying by removing 
+the lower order variable which is 2 in this case, the worst case time complexity is O(n). 
+
+==================
+BSTreeDeleteLeaves
+==================
+
+- Worst case time complexity: O(n)
+
+- Explanation: Similar explanantion to BSTreeNumLeaves's time complexity where the last 'else'
+statement has to traverse the entire size (n) of the tree to get to the leaves and delete them 
+which is the worst case time complexity. Resulting in the overall simplified worst case time
+complexity to be O(n).
+
+==================
+ BSTreeLevelOrder
+==================
+
+- Worst case time complexity: O(n)
+
+- Explanation: The 'while' loop goes through all the nodes in the tree and traverses through
+n nodes, hence the worst time complexity is O(n).
+
+

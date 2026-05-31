@@ -1,0 +1,500 @@
+cd COMP1521/Week5/lab05
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5/lab05
+ls
+dcc bcd.c -o bcd
+./bcd 0x07
+./bcd 0x0102 
+./bcd 0x0402   
+1521 autotest bcd
+give cs1521 lab05_bcd bcd.c
+give cs1521 lab05_bcd bcd.c
+dcc packed_bcd.c -o packed_bcd
+./packed_bcd 0x42 
+./packed_bcd 0x9999
+./packed_bcd 0x42424242 
+1521 autotest packed_bcd
+give cs1521 lab05_packed_bcd packed_bcd.c
+// shifts right by 4 bits to go to next digit
+1521 autotest packed_bcd
+give cs1521 lab05_packed_bcd packed_bcd.c
+dcc bcd_add.c -o bcd_add
+./bcd_add 123456789123456789 123456789123456789
+./bcd_add 999999999999999999 1
+./bcd_add 777777777777777777777777777777777777 888888888888888888888888888888888888
+./bcd_add 987654321987654321987654321 98765987659876598765
+1521 autotest bcd_add
+give cs1521 lab05_bcd_add bcd_add.c
+code nuxi.s
+1521 mipsy nuxi.s
+1521 mipsy nuxi.s
+1521 mipsy nuxi.s
+1521 mipsy nuxi.s
+1521 autotest nuxi
+give cs1521 lab05_nuxi nuxi.s
+dcc bcd_arithmetic.c -p bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+./bcd_arithmetic 1123456789123456789 - 1123456789123456788
+./bcd_arithmetic 123456789123456789 '*' 123456789123456789
+./bcd_arithmetic 15241578780673678515622620750190521 / 123456789123456789
+./bcd_arithmetic 15241578780673678515622620750190521 / 123456789123456789
+./bcd_arithmetic 123456789 '*' 987654321 +  987654321 / 1234
+./bcd_arithmetic 14 / 5
+./bcd_arithmetic 15241578780673678515622620750190521 / 123456789123456789
+1521 autotest bcd_arithmetic
+1521 autotest bcd_arithmetic
+1521 autotest bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+1521 autotest bcd_arithmetic
+dcc bcd_arithmetic.c -o bcd_arithmetic
+1521 autotest bcd_arithmetic
+give cs1521 lab05_bcd_arithmetic bcd_arithmetic.c
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5
+ls
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+cd week5
+cd Week
+cd Week5
+ls
+mkdir test05
+cd test05
+1521 fetch test05
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5/test05/
+ls
+dcc line_char.c -o line_char
+./line_char]
+./line_char
+./line_char
+1521 mipsy line_char.s
+1521 mipsy line_char.s
+dcc line_length.c -o line_length
+ls
+./line_length 
+1521 mipsy line_length.s
+1521 mipsy line_length.s
+dcc palindrome.c -o palindrome
+./palindrome 
+hannah
+./palindrome 
+./palindrome 
+1521 mipsy palindrome.s
+1521 mipsy palindrome.s
+1521 mipsy palindrome.s
+1521 mipsy palindrome.s
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week5/test05/
+ls
+code .
+1521 mipsy line_char.s
+1521 mipsy line_char.s
+Hello Andrew!
+1521 mipsy line_char.s
+1521 mipsy line_char.s
+1521 autotest line_char
+1521 mipsy line_length.s
+1521 mipsy line_length.s
+1521 mipsy line_length.s
+1521 autotest line_length
+1521 mipsy palindrome.s
+canoe
+canoe
+1521 mipsy palindrome.s
+ madamimadam
+1521 mipsy palindrome.s
+1521 mipsy palindrome.s
+1521 mipsy palindrome.s
+1521 mipsy palindrome.s
+1521 autotest palindrome
+give cs1521 test05_line_char line_char.s
+give cs1521 test05_line_length line_length.s
+give cs1521 test05_palindrome palindrome.s
+cd ../..
+mkdir Week6
+mkdir test06
+cd test06
+1521 fetch test06
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/We4k6
+cd COMP1521
+ls
+cd Week5
+ls
+cd ..
+cd test06
+ls
+dcc bit_count.c -o bit_count
+./bit_count
+./bit_count 0011
+./bit_count 0000001001001
+dcc bit_swap.c -o bit_swap
+./bit_swap 1101
+./bit_swap 0b1101
+./bit_swap 13
+dcc short_swap.c -o short_swap
+./short_swap 0x3412
+make short_swap
+./short_swap 0x1234
+./short_swap 0xfade
+./short_swap 0x01080
+1521 autotest short_swap
+make bit_count
+./bit_count 0x123456789abcdef0
+./bit_count 0xffffffffffffffff
+./bit_count 0x0000000000000000
+./bit_count 0x0000000400000000
+./bit_count 0x8000000000000001
+1521 autotest bit_count
+make bit_swap
+./bit_swap 0x1111111111111111
+./bit_swap 0x1111888855553333
+./bit_swap 0x0000000400000000
+./bit_swap 0x8000000000000001
+./bit_swap 0x123456789abcdef0
+1521 autotest bit_swap
+give cs1521 test06_short_swap short_swap.c
+give cs1521 test06_bit_count bit_count.c
+give cs1521 test06_bit_swap bit_swap.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+mkdir Week7
+cd Week7
+mkdir Lec
+cd Lec
+code open_write.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/Lec
+code open_read.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/Lec
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/Lec
+ls
+cd ./../..
+cd ..
+ls
+cd Public/
+ls
+cd COMP1521/Week7/Lec
+cd ..
+cd COMP1521/Week7/Lec
+code fseek.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/Lec
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7
+ls
+mkdir lab07
+cd lab07
+1521 fetch lab07
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/lab07
+make addi
+echo 'addi $9 $27 42' | 1521 spim2hex
+./addi 9 27 42
+echo 'addi $17 $19 -3' | 1521 spim2hex
+./addi 17 19 -3
+1521 autotest addi
+give cs1521 lab07_addi addi.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/lab07/
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/lab07
+ls
+code floats.h
+make float_bits
+./float_bits -42
+./float_bits 3.14159
+./float_bits -inf
+1521 autotest float_bits
+give cs1521 lab07_float_bits float_bits.c
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/lab07
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/lab07
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/lab07
+make
+./float_2048 1
+./float_2048 3.14159265
+./float_2048 -2.718281828e-20
+./float_2048 1e38
+./float_2048 -1e37
+./float_2048 inf
+./float_2048 -inf
+./float_2048 nan
+1521 autotest float_2048
+give cs1521 lab07_float_2048 float_2048.c
+./float_less 1 2
+make
+./float_less 1 2
+./float_less -3.14159265 -2.718281828e-20
+./float_less -inf inf
+./float_less -0 0
+./float_less NaN inf
+1521 autotest float_less
+give cs1521 lab07_float_less float_less.c
+make
+./float_print 1
+./float_print 3.14159265
+./float_print -2.718281828e-20
+./float_print 1.7e38
+./float_print inf
+./float_print -inf
+./float_print nan
+1521 autotest float_print
+make
+make
+make
+make
+1521 autotest float_print
+make
+1521 autotest float_print
+make
+1521 autotest float_print
+give cs1521 lab07_float_print float_print.c
+cd ..
+mkdir test07
+cd test07
+1521 fetch test07
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/test07
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/test07
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/test07
+make
+./bit_rotate 
+./bit_rotate 2
+./bit_rotate 1 0x8001
+./bit_rotate 4 0x1234 0xABCD
+./bit_rotate -1 0x8001
+cd ..
+code .
+cd test07/
+make
+./float_exp 1.0 2.0 0.5 -1.0 0.0 1234.5
+make
+./sign_flip 1.0 -1.0 6.5 -6.5 0.0 -0.0 999.99 -999.99
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week7/test07
+make
+./float_exp -42
+./float_exp 3.14159
+./float_exp -inf
+1521 autotest float_exp
+give cs1521 test07_float_exp float_exp.c
+./sign_flip -42
+./sign_flip 3.14159
+./sign_flip -2.718
+./sign_flip -inf
+1521 autotest sign_flip
+give cs1521 test07_sign_flip sign_flip.c
+./bit_rotate 5 0x0001
+./bit_rotate 15 0x0001
+./bit_rotate 18 0x0001
+./bit_rotate -3 0x0001
+1521 autotest bit_rotate
+give cs1521 test07_bit_rotate bit_rotate.c
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week8
+ks
+ls
+mkdir lab08
+cd lab08
+1521 fetch lab08
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week8/lab08
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week8/lab08
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week8/lab08
+make nolibc
+./nolibc hello.txt 72 101 108 108 111 33 10
+cat hello.txt
+./nolibc count.binary 1 2 3 251 252 253 254 255
+./print_bytes count.binary
+./nolibc 4_bytes.binary 222 173 190 239
+./print_bytes 4_bytes.binary
+1521 autotest nolibc
+give cs1521 lab08_nolibc nolibc.c
+code read_lit_file.c
+ls
+code examples.zip
+unzip examples.zip 
+ls
+cd examples
+ls
+code one_record.lit 
+code assortment.lit
+code one_record.lit 
+make read_lit_file
+dcc -o read_lit_file read_lit_file.c
+cd ..
+make read_lit_file
+xxd examples/one_record.lit
+./read_lit_file examples/one_record.lit
+./read_lit_file examples/assortment.lit
+make read_lit_file
+./read_lit_file examples/assortment.lit
+./read_lit_file examples/completely_empty.lit
+./read_lit_file examples/too_short_1.lit  
+./read_lit_file examples/invalid_num_bytes_1.lit
+1521 autotest read_lit_file
+give cs1521 lab08_read_lit_file read_lit_file.c
+code hidden_strings.c
+dcc hidden_strings.c -o hidden_strings
+./create_binary_file test_file 72 101 108 108 111 255 255 65 110 100 114 101 119
+./hidden_strings test_file
+cat secret.c
+gcc secret.c -o binary1
+gcc secret.c -g -o binary2
+gcc secret.c -s -o binary3
+./hidden_strings binary1
+1521 autotest hidden_strings
+give cs1521 lab08_hidden_strings hidden_strings.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week8/lab08
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week8/lab08
+ls
+code last_line.c
+make last_line
+dcc last_line.c -o last_line
+echo -e 'hello\ngood bye' >hello_goodbye.txt
+cat hello_goodbye.txt
+./last_line hello_goodbye.txt
+echo -n -e 'hello\ngoodbye' >no_last_newline.txt
+./last_line no_last_newline.txt
+echo -e 'Hello\nGood Bye'|dd status=none seek=1T bs=1 of=/tmp/gigantic_file$$
+ls -l /tmp/gigantic_file$$
+./last_line /tmp/gigantic_file$$
+1521 autotest last_line
+give cs1521 lab08_last_line last_line.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week8
+ls
+mkdir test08
+cd test08
+1521 fetch test08
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week8/test08
+code compare_file.c
+code count_vowels.c
+code remove_vowels.c
+dcc compare_file.c -o compare_file
+echo hello world > file1
+echo hello world > file2
+dcc compare_file.c -o compare_file
+echo hello world > file1
+echo hello world > file2
+./compare_file file1 file2
+echo -n hello > file3
+./compare_file file1 file3
+echo help me > file4
+./compare_file file1 file4
+1521 autotest compare_file
+give cs1521 test08_compare_file compare_file.c
+dcc count_vowels.c -o count_vowels
+cat hello.txt
+./count_vowels hello.txt
+1521 autotest count_vowels
+give cs1521 test08_count_vowels count_vowels.c
+dcc remove_vowels.c -o remove_vowels
+cat hello.txt
+./remove_vowels hello.txt no_vowels.txt
+cat no_vowels.txt
+1521 autotest remove_vowels
+give cs1521 test08_remove_vowels remove_vowels.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+mkdir -m 700 stdio
+cd stdio
+1521 fetch stdio
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio
+1521 stdio-examples
+ls
+make examples/subset0/fclose_fileno_errors
+./examples/subset0/fclose_fileno_errors
+make
+cd COMP1521/stdio/
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+man 2 open
+cd COMP1521/stdio/
+ls
+man 2 open
+man 3 fopen
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+fclose(3)
+man 3 fclose
+man 2 close
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio/
+make subset 0
+make subset0
+1521 autotest stdio subset0
+make subset0
+1521 autotest stdio subset0
+make subset0
+1521 autotest stdio subset0
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio/
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio/
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/stdio/
+code .

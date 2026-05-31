@@ -1,0 +1,15 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory '/import/kamen/4/z5324137/COMP2521/Week2/Lab02'
+gcc -Wall -Werror -g   -c -o runQueue.o runQueue.c
+gcc -Wall -Werror -g   -c -o ListQueue.o ListQueue.c
+gcc -Wall -Werror -g -o runListQueue runQueue.o ListQueue.o
+gcc -Wall -Werror -g   -c -o ArrayQueue.o ArrayQueue.c
+gcc -Wall -Werror -g -o runArrayQueue runQueue.o ArrayQueue.o
+gcc -Wall -Werror -g   -c -o CircularArrayQueue.o CircularArrayQueue.c
+gcc -Wall -Werror -g -o runCircularArrayQueue runQueue.o CircularArrayQueue.o
+gcc -Wall -Werror -g   -c -o testQueue.o testQueue.c
+gcc -Wall -Werror -g -o testListQueue testQueue.o ListQueue.o
+gcc -Wall -Werror -g -o testArrayQueue testQueue.o ArrayQueue.o
+gcc -Wall -Werror -g -o testCircularArrayQueue testQueue.o CircularArrayQueue.o
+make: Leaving directory '/import/kamen/4/z5324137/COMP2521/Week2/Lab02'
+ 

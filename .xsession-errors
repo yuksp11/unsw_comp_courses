@@ -1,0 +1,199 @@
+/etc/gdm/Xsession.gdm: Beginning session setup...
+localuser:z5324137 being added to access control list
+dbus-update-activation-environment: systemd --user not found, ignoring --systemd argument
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting QT_LINUX_ACCESSIBILITY_ALWAYS_ON=1
+dbus-update-activation-environment: systemd --user not found, ignoring --systemd argument
+dbus-update-activation-environment: setting MANPATH=/import/kamen/4/z5324137/man:/usr/local/man:/usr/local/X11/man:/usr/man:/usr/share/man
+dbus-update-activation-environment: setting cadPATH=/usr/local/cad/bin:/usr/local/cad/other/bin:/usr/local/cad/ucb/bin
+dbus-update-activation-environment: setting localPATH=/usr/local/bin
+dbus-update-activation-environment: setting gnuMANPATH=/usr/local/gnu/man
+dbus-update-activation-environment: setting SHELL=/usr/local/bin/bash
+dbus-update-activation-environment: setting XDG_SESSION_COOKIE=fdcdb4be44a5d4044d2825795e28e701-1624334731.664534-1624198421
+dbus-update-activation-environment: setting QT_LINUX_ACCESSIBILITY_ALWAYS_ON=1
+dbus-update-activation-environment: setting LD_PRELOAD=libgtk3-nocsd.so.0
+dbus-update-activation-environment: setting etcPATH=/usr/local/etc:/usr/etc:/etc:/sbin:/usr/sbin
+dbus-update-activation-environment: setting USER=z5324137
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting shareMANPATH=/usr/local/share/man
+dbus-update-activation-environment: setting sysMANPATH=/usr/man:/usr/share/man
+dbus-update-activation-environment: setting sharePATH=/usr/local/share/bin-pc.amd64.linux:/usr/local/share/bin
+dbus-update-activation-environment: setting x11PATH=/usr/local/X11/bin:/usr/bin/X11
+dbus-update-activation-environment: setting USERNAME=z5324137
+dbus-update-activation-environment: setting ANDROID_SRC=/usr/lib/android-sdk
+dbus-update-activation-environment: setting DESKTOP_SESSION=default
+dbus-update-activation-environment: setting PATH=/import/kamen/4/z5324137/bin-pc.amd64.linux:/import/kamen/4/z5324137/bin:/usr/local/bin:/usr/bin:/bin
+dbus-update-activation-environment: setting GDM_XSERVER_LOCATION=local
+dbus-update-activation-environment: setting LC_COLLATE=POSIX
+dbus-update-activation-environment: setting PWD=/import/kamen/4/z5324137
+dbus-update-activation-environment: setting localMANPATH=/usr/local/man
+dbus-update-activation-environment: setting LANG=en_AU.UTF-8
+dbus-update-activation-environment: setting GDM_LANG=en_AU.UTF-8
+dbus-update-activation-environment: setting PS1=kora10 % 
+dbus-update-activation-environment: setting gnuPATH=/usr/local/gnu/bin
+dbus-update-activation-environment: setting GDMSESSION=default
+dbus-update-activation-environment: setting PS2=> 
+dbus-update-activation-environment: setting KRB5CCNAME=FILE:/tmp/krb5cc_56667_YQ6Jna
+dbus-update-activation-environment: setting HOME=/import/kamen/4/z5324137
+dbus-update-activation-environment: setting SHLVL=1
+dbus-update-activation-environment: setting ALSA_CARD=PCH
+dbus-update-activation-environment: setting XDG_CACHE_HOME=/tmp/cache-56667-2thTJt
+dbus-update-activation-environment: setting LOGNAME=z5324137
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:abstract=/tmp/dbus-fsQRV9Q4Vo,guid=87864a48866becbdbc1a764860d1618b
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/local/share/:/usr/share/:/usr/share/gdm/
+dbus-update-activation-environment: setting sysPATH=/usr/ucb:/usr/bin:/bin:/usr/ccs/bin
+dbus-update-activation-environment: setting GTK_CSD=0
+dbus-update-activation-environment: setting ARCH=pc.amd64.linux
+dbus-update-activation-environment: setting WINDOWPATH=7:7
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/tmp/run-56667-N3fIGy
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting x11MANPATH=/usr/local/X11/man:/usr/X11R6/man
+dbus-update-activation-environment: setting XAUTHORITY=/import/kamen/4/z5324137/.Xauthority
+dbus-update-activation-environment: setting _=/usr/bin/dbus-update-activation-environment
+Sourcing /import/kamen/4/z5324137/.profile ..
+Running: x-session-manager
+Cannot open /.withenv: Permission denied at /usr/local/etc/stash.withenv line 13.
+/usr/bin/startxfce4: X server already running on display :0
+libGL error: unable to load driver: swrast_dri.so
+libGL error: failed to load driver: swrast
+xfce4-session-Message: ssh-agent is already running; starting gpg-agent without ssh support
+/usr/share/system-config-printer/applet.py:45: PyGIWarning: Notify was imported without specifying a version first. Use gi.require_version('Notify', '0.7') before import to ensure that the right version gets loaded.
+  from gi.repository import Notify
+thunar-volman: Unsupported USB device type.
+thunar-volman: Unsupported input device type.
+thunar-volman: Unsupported input device type.
+thunar-volman: Unsupported input device type.
+thunar-volman: Unsupported input device type.
+thunar-volman: Unsupported input device type.
+thunar-volman: Unsupported input device type.
+thunar-volman: Unsupported USB device type.
+thunar-volman: Unsupported USB device type.
+Xsession: X session started for z5324137 at Thu 19 Feb 2026 10:09:48 AEDT
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/56667/bus
+dbus-update-activation-environment: setting DISPLAY=vx07.orchestra.cse.unsw.EDU.AU:1
+localuser:z5324137 being added to access control list
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/local/share/:/usr/share/
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting ARCH=pc.amd64.linux
+dbus-update-activation-environment: setting USER=z5324137
+dbus-update-activation-environment: setting LANGUAGE=en_AU:en
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=unspecified
+dbus-update-activation-environment: setting HOME=/import/kamen/4/z5324137
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/56667/bus
+dbus-update-activation-environment: setting LOGNAME=z5324137
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=background
+dbus-update-activation-environment: setting PATH=/usr/local/bin:/usr/bin:/bin:/usr/games
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/56667
+dbus-update-activation-environment: setting DISPLAY=vx07.orchestra.cse.unsw.EDU.AU:1
+dbus-update-activation-environment: setting LANG=en_AU.UTF-8
+dbus-update-activation-environment: setting SHELL=/usr/local/bin/bash
+dbus-update-activation-environment: setting KRB5CCNAME=FILE:/tmp/krb5cc_56667_qlI3Lu
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/56667/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting PWD=/import/kamen/4/z5324137
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/local/share/:/usr/share/
+/usr/bin/x-session-manager: X server already running on display vx07.orchestra.cse.unsw.EDU.AU:1
+** Message: 10:09:48.700: Failed to fetch _NET_NUMBER_OF_DESKTOPS; assuming 1
+** Message: 10:09:48.700: Failed to get _NET_WORKAREA; using full screen dimensions
+** Message: 10:09:48.700: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+** Message: 10:09:48.700: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+/usr/bin/iceauth:  creating new authority file /run/user/56667/ICEauthority
+xfce4-session-Message: 10:09:48.706: SSH authentication agent is already running
+gpg-agent: a gpg-agent is already running - not starting a new one
+** Message: 10:09:49.113: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+
+(xfwm4:3971879): xfwm4-WARNING **: 10:09:49.539: Unsupported GL renderer (llvmpipe (LLVM 19.1.7, 256 bits)).
+** Message: 10:09:50.018: Unable to migrate old setting /backdrop/screen0/monitor1/last-single-image; monitor 1 is not currently attached
+** Message: 10:09:50.018: Unable to migrate old setting /backdrop/screen0/monitor1/color-style; monitor 1 is not currently attached
+** Message: 10:09:50.019: Unable to migrate old setting /backdrop/screen0/monitor1/color2; monitor 1 is not currently attached
+** Message: 10:09:50.020: Unable to migrate /backdrop/screen0/monitor0/color2 to RGBA as it contains invalid data
+** Message: 10:09:50.020: Unable to migrate old setting /backdrop/screen0/monitor1/brightness; monitor 1 is not currently attached
+** Message: 10:09:50.033: Unable to migrate old setting /backdrop/screen0/monitor1/last-image; monitor 1 is not currently attached
+** Message: 10:09:50.040: Unable to migrate /backdrop/screen0/monitor0/color1 to RGBA as it contains invalid data
+** Message: 10:09:50.042: Unable to migrate old setting /backdrop/screen0/monitor1/image-path; monitor 1 is not currently attached
+** Message: 10:09:50.043: Unable to migrate old setting /backdrop/screen0/monitor1/image-show; monitor 1 is not currently attached
+** Message: 10:09:50.044: Unable to migrate old setting /backdrop/screen0/monitor1/color1; monitor 1 is not currently attached
+/usr/bin/xbindkeys_autostart: line 24: CONF: unbound variable
+
+** (light-locker:3971930): ERROR **: 10:09:50.108: Environment variable XDG_SESSION_PATH not set. Is LightDM running?
+Failure: Module initialization failed
+
+** (xiccd:3971953): CRITICAL **: 10:09:50.149: failed to create colord device: failed to obtain org.freedesktop.color-manager.create-device auth
+
+(polkit-mate-authentication-agent-1:3971933): GLib-CRITICAL **: 10:09:50.231: g_variant_new_string: assertion 'string != NULL' failed
+
+(polkit-mate-authentication-agent-1:3971933): polkit-mate-1-WARNING **: 10:09:50.232: Failed to register client: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.gnome.SessionManager was not provided by any .service files
+
+** (xfdesktop:3971921): WARNING **: 10:10:26.885: Failed to register the newly set background with AccountsService '/usr/share/images/desktop-base/default': GDBus.Error:org.freedesktop.Accounts.Error.PermissionDenied: Not authorized
+
+** (xfdesktop:3971921): WARNING **: 10:26:00.665: Failed to register the newly set background with AccountsService '/usr/share/images/desktop-base/default': GDBus.Error:org.freedesktop.Accounts.Error.PermissionDenied: Not authorized
+
+** (xfdesktop:3971921): WARNING **: 10:26:00.820: Failed to register the newly set background with AccountsService '/usr/share/images/desktop-base/default': GDBus.Error:org.freedesktop.Accounts.Error.PermissionDenied: Not authorized
+Xlib:  extension "DPMS" missing on display "vx07.orchestra.cse.unsw.EDU.AU:1".
+
+(xfce4-terminal:3972414): libxfce4ui-WARNING **: 11:28:00.441: ICE I/O Error
+
+(xfce4-terminal:3972414): libxfce4ui-WARNING **: 11:28:00.441: Disconnected from session manager.
+
+(xfsettingsd:3971899): libxfce4ui-WARNING **: 11:28:00.441: ICE I/O Error
+
+(xfsettingsd:3971899): libxfce4ui-WARNING **: 11:28:00.441: Disconnected from session manager.
+X connection to vx07.orchestra.cse.unsw.EDU.AU:1.0 broken (explicit kill or server shutdown).
+
+** (xfdesktop:3971921): WARNING **: 11:28:00.456: Failed to register the newly set background with AccountsService '/usr/share/images/desktop-base/default': GDBus.Error:org.freedesktop.Accounts.Error.PermissionDenied: Not authorized
+Xsession: X session started for z5324137 at Thu 19 Feb 2026 14:04:30 AEDT
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/56667/bus
+dbus-update-activation-environment: setting DISPLAY=:0
+localuser:z5324137 being added to access control list
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/local/share/:/usr/share/
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting ARCH=pc.amd64.linux
+dbus-update-activation-environment: setting USER=z5324137
+dbus-update-activation-environment: setting LANGUAGE=en_AU:en
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting HOME=/import/kamen/4/z5324137
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/56667/bus
+dbus-update-activation-environment: setting LOGNAME=z5324137
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting WINDOWPATH=7
+dbus-update-activation-environment: setting PATH=/usr/local/bin:/usr/bin:/bin:/usr/games
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/56667
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting LANG=en_AU.UTF-8
+dbus-update-activation-environment: setting SHELL=/usr/local/bin/bash
+dbus-update-activation-environment: setting KRB5CCNAME=FILE:/tmp/krb5cc_56667_Ox0N8U
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/56667/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting PWD=/import/kamen/4/z5324137
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/local/share/:/usr/share/
+/usr/bin/x-session-manager: X server already running on display :0
+** Message: 14:04:31.195: Failed to fetch _NET_NUMBER_OF_DESKTOPS; assuming 1
+** Message: 14:04:31.196: Failed to get _NET_WORKAREA; using full screen dimensions
+** Message: 14:04:31.196: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+** Message: 14:04:31.196: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+/usr/bin/iceauth:  creating new authority file /run/user/56667/ICEauthority
+xfce4-session-Message: 14:04:31.201: SSH authentication agent is already running
+gpg-agent: a gpg-agent is already running - not starting a new one
+** Message: 14:04:31.469: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+
+** (light-locker:1611747): ERROR **: 14:04:32.025: Environment variable XDG_SESSION_PATH not set. Is LightDM running?
+/usr/bin/xbindkeys_autostart: line 24: CONF: unbound variable
+
+(polkit-mate-authentication-agent-1:1611768): GLib-CRITICAL **: 14:04:32.117: g_variant_new_string: assertion 'string != NULL' failed
+
+(polkit-mate-authentication-agent-1:1611768): polkit-mate-1-WARNING **: 14:04:32.117: Failed to register client: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.gnome.SessionManager was not provided by any .service files
+
+** (xiccd:1611771): CRITICAL **: 14:04:32.117: failed to create colord device: failed to obtain org.freedesktop.color-manager.create-device auth
+
+** (xfdesktop:1611740): WARNING **: 14:05:07.798: Failed to register the newly set background with AccountsService '(null)': GDBus.Error:org.freedesktop.Accounts.Error.PermissionDenied: Not authorized
+[GFX1-]: Calling WaitFlushedEvent::Run: is delayed: 7340
+[GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
+[GFX1-]: Detect DeviceReset DeviceResetReason::FORCED_RESET DeviceResetDetectPlace::WR_SIMULATE in Parent process
+[GFX1-]: Failed to connect WebRenderBridgeChild. isParent=false
+[GFX1-]: IPC Channel is already torn down unexpectedly
+
+[GFX1-]: IPC Channel is already torn down unexpectedly
+
+[GFX1-]: Failed to connect WebRenderBridgeChild. isParent=false
+[GFX1-]: Failed to connect WebRenderBridgeChild. isParent=false
+X connection to :0.0 broken (explicit kill or server shutdown).

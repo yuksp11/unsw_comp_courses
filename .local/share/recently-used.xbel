@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///import/kamen/4/z5324137/COMP2521" added="2022-09-25T10:31:46.911647Z" modified="2022-09-25T10:31:46.911654Z" visited="2022-09-25T10:31:46.911648Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="chromium" exec="&apos;chromium %u&apos;" modified="2022-09-25T10:31:46.911650Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///import/kamen/4/z5324137/COMP1511" added="2022-09-26T01:13:03.052418Z" modified="2022-09-26T01:13:03.052425Z" visited="2022-09-26T01:13:03.052419Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="chromium" exec="&apos;chromium %u&apos;" modified="2022-09-26T01:13:03.052421Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///import/kamen/4/z5324137/COMP1531" added="2022-09-26T01:14:15.399128Z" modified="2022-09-26T01:14:15.399134Z" visited="2022-09-26T01:14:15.399129Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="chromium" exec="&apos;chromium %u&apos;" modified="2022-09-26T01:14:15.399131Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

@@ -1,0 +1,9 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory '/import/kamen/4/z5324137/COMP2521/Week7/Lab07'
+gcc -Wall -Werror -g solver.c solveBfs.c Maze.o Queue.o matrix.o -o solveBfs
+ 
+gcc -Wall -Werror -g solver.c solveDfs.c Maze.o Stack.o matrix.o -o solveDfs
+gcc -Wall -Werror -g solver.c solveDfsBacktrack.c Maze.o matrix.o -o solveDfsBacktrack
+gcc -Wall -Werror -g solver.c solveKeepLeft.c Maze.o matrix.o -o solveKeepLeft
+make: Leaving directory '/import/kamen/4/z5324137/COMP2521/Week7/Lab07'
+ 

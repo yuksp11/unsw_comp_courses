@@ -1,0 +1,500 @@
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+mkdir Week2
+ls
+cd Week2
+ls
+mkdir Lec
+cd Lec/
+ls
+code array_bytes_indexes.c
+code array_bytes_indexes.s
+code array_bytes_indexes.simple.c
+code array_words_indexes.c
+code array_words_indexes.s
+code array_words_indexes.simple.c
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2/Lec/
+ls
+code flag.c
+code flag.s
+code flag.simple.c
+code print_2d_int.c
+code print_2d_int.s
+code print_2d_int.simple.c
+cd ..
+cd ..
+cd Week1/lab01/
+ls
+cd ../../Week2/L
+cd ../../Week2
+ls
+cd Lec/
+ls
+code Makefile
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2/Lec/
+code sizeof_structs.c
+code simple_struct.c
+code simple_struct.s
+code struct.c
+code struct.s
+cd ../..
+cd ..
+ls
+cd ..
+ls
+cd z5425053
+ls
+cd ..
+cd ..
+ls
+cd ..
+ls
+cd kamen/4
+ls
+cd z5324137
+ls
+cd COMP1521
+ls
+cd Week2
+ls
+cd Lec/
+ls
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2
+ls
+mkdir lab02
+cd lab02/
+ls
+1521 fetch lab02
+ls
+code grade.s
+cd COMP1521/Week2/lab02/
+ls
+code grade.c
+code grade.c
+code count.c
+1521 mipsy grade.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2/lab02/
+ls
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s89
+1521 mipsy grade.s89
+1521 mipsy grade.s
+1521 autotest grade
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+1521 mipsy grade.s
+give cs1521 lab02_grade grade.s
+code count.s
+ls
+1521 mipsy count.s
+1521 mipsy count.s
+1521 mipsy count.s
+1521 mipsy count.s
+1521 autotest count
+give cs1521 lab02_count count.s
+code seven_eleven.c
+code seven_eleven.s
+ls
+1521 autotest count
+give cs1521 lab02_count count.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 mipsy seven_eleven.s
+1521 autotest seven_eleven
+give cs1521 lab02_seven_eleven seven_eleven.s
+code sequence.c
+code sequence.s
+code sequence.c
+1521 mipsy sequence.s
+1521 mipsy sequence.s
+1521 mipsy sequence.s
+1521 mipsy sequence.s
+1521 mipsy sequence.s'
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2/lab02/
+ls
+1521 mipsy sequence.s
+1521 mipsy sequence.s
+1521 mipsy sequence.s
+1521 autotest sequence
+1521 mipsy sequence.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week1/lab01/
+ls
+cd ../../Week2/lab02/
+ls
+1521 autotest sequence
+1521 autotest sequence
+1521 mipsy sequence.s
+1521 mipsy sequence.s
+give cs1521 lab02_sequence sequence.s
+ls
+code tetrahedral.s
+code tetrahedral.c
+1521 mipsy tetrahedral.s
+1521 mipsy tetrahedral.s
+1521 mipsy tetrahedral.s
+1521 mipsy tetrahedral.s
+1521 mipsy tetrahedral.s
+1521 autotest tetrahedral
+give cs1521 lab02_tetrahedral tetrahedral.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week2/
+ls
+cd lec
+ls
+cd Lec
+ls
+cd ../..
+mkdir Week3
+cd Week3
+mkdir Lec
+cd Lec
+code read_array_words.c
+code read_array_words.s
+code modify_2d.c
+code modify_2d.s
+code Makefile
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week3/Lec
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week3/Lec
+ls
+code sum_to.c
+code sum_to.s
+sum_to.simple.c
+code sum_to.simple.c
+code code_to.soln.s
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week3/Lec
+ls
+mv code_to.soln.s functions/
+mv sum_to.simple.c
+mv sum_to.simple.c functions/
+mv sum_to.c functions/
+mv sum_to.s functions/
+ls
+mkdir pizza
+cd pizza
+code piza.c
+rm piz.c
+rm piza.c
+code pizza.c
+code pizza.s
+code pizza.simple.c
+code pizza_solutions.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week3
+ls
+cd lab03
+cd ../Lec
+ls
+code read_array_words.c read_array_words.s
+code read_array_words.c
+code read_array_words.sc
+code read_array_words.s
+code read_array_words.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week3
+ls
+mkdir lab03
+cd lab03/
+1521 fetch lab03
+ls
+code print_bigger.s
+code print_bigger.c
+code numbers1.txt
+code numbers2.txt
+1521 mipsy print_bigger.s <numbers1.txt1
+ls
+1521 mipsy print_bigger.s <numbers1.txt
+1521 mipsy print_bigger.s <numbers1.txt
+1521 mipsy print_bigger.s <numbers1.txt
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week3/lab03/
+ls
+1521 mipsy print_bigger.s <numbers1.txt
+cat numbers2.txt
+1521 mipsy print_bigger.s <numbers2.txt
+1521 autotest print_bigger
+give cs1521 lab03_print_bigger print_bigger.s
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+code COMP1521/Week3/lab03
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week3/lab04
+cd COMP1521/Week3/lab03
+ls
+1521 mipsy dynamic_load.s <add.instructions
+1521 mipsy dynamic_load.s <add.instructions
+1521 mipsy dynamic_load.s <add.instructions
+1521 mipsy dynamic_load.s <add.instructions
+1521 mipsy dynamic_load.s <add.instructions
+1521 mipsy dynamic_load.s <add.instructions
+1521 mipsy dynamic_load.s <add.instructions
+1521 mipsy dynamic_load.s <add.instructions
+1521 mipsy dynamic_load.s <add.instructions
+1521 mipsy dynamic_load.s <add.instructions
+1521 mipsy dynamic_load.s <add.instructions
+1521 mipsy dynamic_load.s <print10.instructions
+1521 mipsy dynamic_load.s <sum_100_squares.instructions
+1521 mipsy dynamic_load.s <sum_100_squares.instructions
+1521 mips_instructions 42.s
+1521 autotest dynamic_load
+give cs1521 lab03_dynamic_load dynamic_load.s
+code unmips.s
+code unmips.c
+ls
+code unmips_examples.txt 
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+ls
+cd COMP1521/Week3/lab03
+ls
+make unmips
+./unmips
+1521 mispy unmips.s
+ls
+1521 mipsy unmips.s
+dcc unmips.c -o unmips
+./unmips
+./unmips
+./unmips
+./unmips
+./unmips
+./unmips
+dcc unmips.c -o unmips
+./unmips
+dcc unmips.c -o unmips
+dcc unmips.c -o unmips
+./unmips
+1521 autotest unmips
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week3/lab03
+ls
+1521 autotest unmips
+give cs1521 lab03_unmips unmips.c
+echo "::sshfs:`echo TTY`:`tty`"
+ls
+cd COMP1521
+ls
+mkdir Week4
+mkdir test03
+cd test03/
+ls
+1521 fetch test03
+ls
+code min.c
+code not13.c
+code square.c
+code min.s
+code not13.s
+code square.s
+1521 mipsy min.s
+1521 mipsy min.s
+1521 mipsy min.s
+echo "::sshfs:`echo TTY`:`tty`"
+ls
+cd COMP1521/Week2
+ls
+cd lab02
+ls
+code sequence.s
+code sequence.c even_eleven.c
+code sequence.c
+code grade.c
+cide grade.s
+code grade.s
+code seven_eleven.c
+code 
+code seven_eleven.s
+code tetrahedral.c
+code tetrahedral.s
+code tetrahedral.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/test03
+ls
+1521 mipsy not13.s
+1521 mipsy not13.s
+1521 mipsy not13.s
+1521 mipsy not13.s
+1521 mipsy not13.s
+1521 mipsy square.s
+1521 mipsy square.s
+1521 mipsy square.s
+1521 mipsy square.s
+1521 mipsy square.s
+./square.c
+dcc square.c -o square
+./square
+./square
+1521 mipsy square.s
+1521 mipsy square.s
+1521 mipsy square.s
+1521 mipsy min.s
+1521 mipsy min.s
+1521 mipsy min.s
+1521 autotest min
+1521 mipsy not13.s
+1521 mipsy not13.s
+1521 mipsy not13.s
+1521 autotest not13
+1521 mipsy square.s
+4
+1521 mipsy square.s
+1521 mipsy square.s
+1521 autotest square
+1521 autotest min
+
+1521 autotest not13
+give cs1521 test03_not13 not13.s
+1521 autotest square
+give cs1521 test03_square square.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+mkdir -m 700 mips_metro
+ls
+cd mips_metro/
+ls
+cd mips_metro
+1521 fetch mips_metro
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+cd mips_metro/
+ls
+1521 mipsy mips_metro.s
+./mips_metro
+dcc mips_metro.c -o mips_metro
+./mips_metro 
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521
+ls
+cd Week4
+ls
+ls
+mkdir Lec
+cd Lec
+ls
+mkdir bitwise
+cd bitwise
+ls
+1521 fetch lec
+1521 fetch week04
+1521 fetch 26T1/live/week_04/invalid_C
+code invalid1.c
+code invalid4.c
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4
+cd Lec
+code integer_types.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/week4/Lec
+cd COMP1521/Week4/Lec
+code integer_types.c
+code overflow_int.c
+code wrap_around_uint.c
+code char_bug.c
+code endian.c
+ls
+mkdir mips_examples
+cd mips_examples/
+code unsigned_arithmetic.s
+code endian.s
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/Lec
+ls
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/Lec
+ls
+cd bitwise/
+ls
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/Lec/bitwise
+ls
+code xor.c
+code shift_as_multiply.c
+code shift_bug.c
+code get_nth_bit.c
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/Lec/bitwise
+code is_odd.s
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/Lec/bitwise/
+ls
+code is_odd.s
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week3/lec
+cd COMP1521/Week3/Lec
+ls
+cd functions/
+ls
+code .
+echo "::sshfs:`echo TTY`:`tty`"
+cd COMP1521/Week4/lab04
+ls
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 autotest mathematics
+1521 autotest mathematics
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 mipsy mathematics.s
+1521 autotest mathematics
+give cs1521 lab04_mathematics mathematics.s
+code .

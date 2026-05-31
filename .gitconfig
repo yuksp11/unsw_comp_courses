@@ -1,0 +1,7 @@
+[user]
+	name = Yuktha Sri Pathi
+	email = y.pathi@student.unsw.edu.au
+[push]
+	default = simple
+[pull]
+	rebase = true

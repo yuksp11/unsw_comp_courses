@@ -1,0 +1,36 @@
+Question 5
+
+(a) Describe and justify the steps you would take to determine which
+    sorting algorithm the program uses.
+
+Since both algorithms share mostly the same properties: Both are stable, not adaptable and have the 
+same worst case time complexity of O(n^2), the difference in time for each sort such as sorted random 
+and reversed can be reviewed instead. 
+I would run the executable giving it about 1000k inputs for each type of input and time it
+1. If an algorithm takes so much more than time than the other algorithm to sorted all 3 types
+of inputs, that is probably the Selection sort.
+2. If an algorithm has a larger difference than the other one between the sorted+reverse and random,
+it is selection. 
+-------------------------------------------------------------------------------------------------------------------
+
+Selection sort is O(n^2) on average, whereas randomised quicksort is
+O(log n). Thus we should determine the time complexity of the program
+by running it on inputs of various sizes (e.g., 10000, 20000, etc.) and
+observing the time taken. If the time taken as the input size increases
+follows a quadratic trend, then the program uses selection sort.
+Otherwise, the program uses randomised quicksort.
+
+
+(b) Is the sorting algorithm that the program uses stable? How confident
+    are you in your conclusion? Explain your answer.
+
+Yes it is stable. 
+Stability: A sorting algorithm is stable if it maintains the relative order of items with equal sort keys.
+With reference to the above definition, in the original input, the first key was ordered as such: (4,7) then (4,3) and
+then (4,4). We expect this same order of the second key to be retained when sorting the first key.
+And this order was retained in the output and the same for the other numbers as well.
+However this does not guarantee that the sorting algorithm is
+stable, as it is possible for an unstable sorting algorithm to produce
+the same output as a stable sorting algorithm. We conclude that the
+program likely uses a stable sorting algorithm, but we are not 100%
+certain.

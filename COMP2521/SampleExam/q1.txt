@@ -1,0 +1,42 @@
+Question 1
+
+(a) What is the maximum input size that can be processed? Justify your
+    answer.
+
+Maximum input size is 19.96 ~ 19. For a normal computer at the initial stage, when an input size of n = 10 is processed,
+it takes 2^10 =  1024 time units which is equivalent to the time units in one day so that is constant even for the fast computer.
+Since the fast computer which is 1000 times faster, gets 1000 times more work done than the normal computer in the same amount of
+time. Hence taking 1024*10^3 as the time given for the fast computer to complete its processes in a day, 
+2^n = 1024*10^3 ---> solving fpr n (number of inputs)
+log(2)^n = log(1024*10^3) ---> taking log on both sides
+n = log(1024*10^3) / log(2)
+  = 19.96
+  ~ 19 max inputs
+
+
+(b) Which of the two algorithms is more efficient? Justify your answer.
+Quad search algorithm is more efficient. Quad search has more work done upfront to search through the array to select three comparisions but 
+it reduces the search space of size n to n/4 which makes the time and space complexity decrease over time and over the space searched. This
+gives it a low amortised time complexity has the algorithm does not more upfront to reduce the work later on.
+However, binary search does less work up front to find one comparison that's used for the whole search, but it only reduces the search space to
+1/2 of the orginal space and the space complecity is more than that of the quad search making the quad search efficient for a large number of 
+inputs as well. (X wrong)
+CORRECT: Binary search needs one comparision to reduce the search space from n to n/2 and two comparisions to get from n/2 while quad needs 
+3 comparisions to reach from n to n/4. Hence Binary search is more efficient.
+
+
+
+(c) What are the time complexities of fnA() and fnB() in terms of a and
+    b? Justify your answer.
+
+Time complexity of fn(A): O(b - a)
+Time complexity of fn(B): O((b - a)^2)
+
+Each recursive call of fnA increases a by 1, until the base case where a
+equals b. Hence the number of calls is equal to the difference between a
+and b. The rest of the work in the function is O(1).
+Therefore fnA() is O(b - a).
+
+fnB() behaves similarly to fnA(), but it also calls fnA() on each call
+of fnB(). Thus fnB() is O((b - a)^2).
+

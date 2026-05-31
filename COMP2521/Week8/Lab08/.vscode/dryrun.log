@@ -1,0 +1,11 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory '/import/kamen/4/z5324137/COMP2521/Week8/Lab08'
+gcc -Wall -Werror -g   -c -o testGraphMST.o testGraphMST.c
+gcc -Wall -Werror -g   -c -o Graph.o Graph.c
+gcc -Wall -Werror -g   -c -o PQ.o PQ.c
+gcc -Wall -Werror -g -o testGraphMST testGraphMST.o Graph.o PQ.o
+gcc -Wall -Werror -g   -c -o gridPlanner.o gridPlanner.c
+gcc -Wall -Werror -g   -c -o planner.o planner.c
+gcc -Wall -Werror -g -o gridPlanner gridPlanner.o Graph.o planner.o PQ.o -lm
+make: Leaving directory '/import/kamen/4/z5324137/COMP2521/Week8/Lab08'
+ 

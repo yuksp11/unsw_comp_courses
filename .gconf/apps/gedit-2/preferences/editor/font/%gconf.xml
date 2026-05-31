@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<gconf>
+	<entry name="use_default_font" mtime="1622519402" type="bool" value="false"/>
+</gconf>
